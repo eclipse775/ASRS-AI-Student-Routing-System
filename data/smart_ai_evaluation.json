@@ -1,0 +1,267 @@
+[
+  {
+    "group": "typos",
+    "expected_department": "it",
+    "text": "My pasword was rejected by the univeristy mailbxo."
+  },
+  {
+    "group": "typos",
+    "expected_department": "it",
+    "text": "The lapotp cannot reach the wireles netwrok."
+  },
+  {
+    "group": "typos",
+    "expected_department": "it",
+    "text": "На ноубтуке не работает принетр, появляется ошыбка."
+  },
+  {
+    "group": "typos",
+    "expected_department": "it",
+    "text": "Құписөзім мен поштамды қалпына келтіру керек."
+  },
+  {
+    "group": "typos",
+    "expected_department": "finance",
+    "text": "The scholraship instalment was not paid to my bakn."
+  },
+  {
+    "group": "typos",
+    "expected_department": "finance",
+    "text": "My tution invioce shows an extra fee."
+  },
+  {
+    "group": "typos",
+    "expected_department": "finance",
+    "text": "Стипендию не перечислили, в банковской квитанци ошибка."
+  },
+  {
+    "group": "typos",
+    "expected_department": "finance",
+    "text": "Шәкіртақм мен төлемм туралы сұраймын."
+  },
+  {
+    "group": "typos",
+    "expected_department": "academic",
+    "text": "My transcritp has the wrong credtis and grdaes."
+  },
+  {
+    "group": "typos",
+    "expected_department": "academic",
+    "text": "I cannot register for the elcetive because of a prerequsite."
+  },
+  {
+    "group": "typos",
+    "expected_department": "academic",
+    "text": "В распиcании лекций ошибка, нужна помощь с регистарцией."
+  },
+  {
+    "group": "typos",
+    "expected_department": "academic",
+    "text": "Транскриптімде бағалр мен крдиттер қате."
+  },
+  {
+    "group": "typos",
+    "expected_department": "health",
+    "text": "I need an appoitment with a doctro for my headahce."
+  },
+  {
+    "group": "typos",
+    "expected_department": "health",
+    "text": "I have a feevr and need a nusrе at the clinic."
+  },
+  {
+    "group": "typos",
+    "expected_department": "health",
+    "text": "У меня кашель и темпратура, нужен врча."
+  },
+  {
+    "group": "typos",
+    "expected_department": "health",
+    "text": "Дәрігергe барғым келеді, дене қызуым көтерілді."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "it",
+    "text": "I am locked out of my university mail."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "it",
+    "text": "Campus wireless keeps cutting out on my notebook."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "it",
+    "text": "Не могу зайти в личный кабинет, забыла код доступа."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "it",
+    "text": "Электронды хат жібере алмаймын, құпия сөзімді ұмыттым."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "finance",
+    "text": "I was charged twice for my studies."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "finance",
+    "text": "Can I get my study fees back?"
+  },
+  {
+    "group": "phrases",
+    "expected_department": "finance",
+    "text": "Деньги за учёбу сняли два раза, хочу вернуть."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "finance",
+    "text": "Оқу ақысын екі рет төлеп қойдым, ақшамды қайтарып алғым келеді."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "academic",
+    "text": "The classes in my timetable overlap."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "academic",
+    "text": "I want to switch my major and talk to an academic adviser."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "academic",
+    "text": "Мне надо поменять специальность и узнать учебный план."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "academic",
+    "text": "Мамандық ауыстырғым келеді, эдвайзермен сөйлесу керек."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "health",
+    "text": "I feel unwell and would like to see the campus physician."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "health",
+    "text": "I need help with my mental wellbeing and would like to see a counsellor."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "health",
+    "text": "Мне нехорошо, хочу попасть на приём к терапевту."
+  },
+  {
+    "group": "phrases",
+    "expected_department": "health",
+    "text": "Өзімді нашар сезініп тұрмын, дәрігердің қабылдауына жазылғым келеді."
+  },
+  {
+    "group": "multiple",
+    "expected_department": null,
+    "text": "My wifi network is broken and my tuition invoice is wrong."
+  },
+  {
+    "group": "multiple",
+    "expected_department": null,
+    "text": "I need a doctor appointment and a scholarship refund."
+  },
+  {
+    "group": "multiple",
+    "expected_department": null,
+    "text": "Не работает интернет на ноутбуке; и ещё не пришла стипендия на банковскую карту."
+  },
+  {
+    "group": "multiple",
+    "expected_department": null,
+    "text": "Емтихан кестесі дұрыс емес, сонымен бірге дәрігерге медициналық кеңес керек."
+  },
+  {
+    "group": "multiple",
+    "expected_department": null,
+    "text": "My printer has an error, and I need to appeal my exam grade."
+  },
+  {
+    "group": "multiple",
+    "expected_department": null,
+    "text": "Please refund my tuition payment and reset my portal password."
+  },
+  {
+    "group": "unclear",
+    "expected_department": null,
+    "text": "Can someone tell me what to do?"
+  },
+  {
+    "group": "unclear",
+    "expected_department": null,
+    "text": "password password password password password"
+  },
+  {
+    "group": "unclear",
+    "expected_department": null,
+    "text": "I have a question about something complicated."
+  },
+  {
+    "group": "unclear",
+    "expected_department": null,
+    "text": "нет не знаю что случилось"
+  },
+  {
+    "group": "unclear",
+    "expected_department": null,
+    "text": "Көмектесіңізші, түсінбедім."
+  },
+  {
+    "group": "unclear",
+    "expected_department": null,
+    "text": "I have a password or something, not sure."
+  },
+  {
+    "group": "unclear",
+    "expected_department": null,
+    "text": "A general university question, no specific details."
+  },
+  {
+    "group": "context",
+    "expected_department": "finance",
+    "text": "My tuition payment failed; I need a refund, not a password reset."
+  },
+  {
+    "group": "context",
+    "expected_department": "finance",
+    "text": "I paid my tuition through the online portal, but the finance office has no receipt."
+  },
+  {
+    "group": "context",
+    "expected_department": "academic",
+    "text": "My grade and transcript are incorrect in the student portal."
+  },
+  {
+    "group": "context",
+    "expected_department": "academic",
+    "text": "I need to appeal my exam grade, not ask about tuition fees."
+  },
+  {
+    "group": "context",
+    "expected_department": "health",
+    "text": "I need medical advice from a doctor, not help with my laptop."
+  },
+  {
+    "group": "context",
+    "expected_department": "health",
+    "text": "My exam stress is making me anxious, I want to speak to a psychologist."
+  },
+  {
+    "group": "context",
+    "expected_department": "it",
+    "text": "My portal password is not working during course registration."
+  },
+  {
+    "group": "context",
+    "expected_department": "it",
+    "text": "My laptop cannot connect to the wireless network during lectures."
+  }
+]

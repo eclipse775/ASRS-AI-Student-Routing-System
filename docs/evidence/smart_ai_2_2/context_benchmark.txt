@@ -1,0 +1,4 @@
+romanized {"total": 8, "clear": 8, "correct_auto": 7, "expected_review": 0, "correct_review": 0, "wrong_auto": 0, "clear_review": 1}
+all {"total": 24, "clear": 16, "correct_auto": 13, "expected_review": 8, "correct_review": 8, "wrong_auto": 0, "clear_review": 3}
+context {"total": 8, "clear": 8, "correct_auto": 6, "expected_review": 0, "correct_review": 0, "wrong_auto": 0, "clear_review": 2}
+review {"total": 8, "clear": 0, "correct_auto": 0, "expected_review": 8, "correct_review": 8, "wrong_auto": 0, "clear_review": 0}

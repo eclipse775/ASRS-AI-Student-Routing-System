@@ -1,0 +1,4 @@
+participant_id,profile,story,task_completed,time_seconds,errors,satisfaction_1_to_5,problem,tag_1,tag_2
+P01,student,US1,1,95,0,5,,,
+P01,student,US5,1,40,1,4,Looked for the status in the wrong menu,Navigation,Confusion
+P02,support,US4,1,120,0,4,,,

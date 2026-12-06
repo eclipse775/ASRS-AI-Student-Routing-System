@@ -1,0 +1,40 @@
+test_kazakh_inflections (tests.test_local_multilingual.LocalMultilingualTests.test_kazakh_inflections) ... ok
+test_original_foreign_message_is_not_claimed_as_translation (tests.test_local_multilingual.LocalMultilingualTests.test_original_foreign_message_is_not_claimed_as_translation) ... ok
+test_phrase_consumed_once (tests.test_local_multilingual.LocalMultilingualTests.test_phrase_consumed_once) ... ok
+test_russian_inflections (tests.test_local_multilingual.LocalMultilingualTests.test_russian_inflections) ... ok
+test_single_phrase_and_repetitions_still_abstain (tests.test_local_multilingual.LocalMultilingualTests.test_single_phrase_and_repetitions_still_abstain) ... ok
+test_synthetic_multilingual_challenge (tests.test_local_multilingual.LocalMultilingualTests.test_synthetic_multilingual_challenge) ... ok
+test_whole_word_matching (tests.test_local_multilingual.LocalMultilingualTests.test_whole_word_matching) ... ok
+test_confusable_cyrillic_normalization (tests.test_smart_intake.SmartIntakeTests.test_confusable_cyrillic_normalization) ... ok
+test_edit_distance_insert_delete_replace_transpose (tests.test_smart_intake.SmartIntakeTests.test_edit_distance_insert_delete_replace_transpose) ... ok
+test_exact_known_word_not_replaced (tests.test_smart_intake.SmartIntakeTests.test_exact_known_word_not_replaced) ... ok
+test_explicitly_excluded_topic_and_problem_negation (tests.test_smart_intake.SmartIntakeTests.test_explicitly_excluded_topic_and_problem_negation) ... ok
+test_multilingual_typos (tests.test_smart_intake.SmartIntakeTests.test_multilingual_typos) ... ok
+test_multiple_departments_require_review (tests.test_smart_intake.SmartIntakeTests.test_multiple_departments_require_review) ... ok
+test_result_contract_and_original_foreign_text (tests.test_smart_intake.SmartIntakeTests.test_result_contract_and_original_foreign_text) ... ok
+test_synthetic_development_challenge (tests.test_smart_intake.SmartIntakeTests.test_synthetic_development_challenge) ... ok
+test_typo_recovery_requires_unique_concept (tests.test_smart_intake.SmartIntakeTests.test_typo_recovery_requires_unique_concept) ... ok
+test_typo_routing_english (tests.test_smart_intake.SmartIntakeTests.test_typo_routing_english) ... ok
+test_unclear_repetition_and_generic_studies (tests.test_smart_intake.SmartIntakeTests.test_unclear_repetition_and_generic_studies) ... ok
+test_abstain_from_generic_or_single_term (tests.test_context_intake.ContextIntakeTests.test_abstain_from_generic_or_single_term) ... ok
+test_context_development_challenge (tests.test_context_intake.ContextIntakeTests.test_context_development_challenge) ... ok
+test_cross_language_conflict (tests.test_context_intake.ContextIntakeTests.test_cross_language_conflict) ... ok
+test_exact_aliases_no_substring_and_no_duplicate_feature (tests.test_context_intake.ContextIntakeTests.test_exact_aliases_no_substring_and_no_duplicate_feature) ... ok
+test_indirect_description (tests.test_context_intake.ContextIntakeTests.test_indirect_description) ... ok
+test_latin_script_kazakh (tests.test_context_intake.ContextIntakeTests.test_latin_script_kazakh) ... ok
+test_latin_script_russian (tests.test_context_intake.ContextIntakeTests.test_latin_script_russian) ... ok
+test_conflicting_contrast_clauses_require_review (tests.test_intent_intake.IntentIntakeTests.test_conflicting_contrast_clauses_require_review) ... ok
+test_correction_of_previous_topic_not_discarded (tests.test_intent_intake.IntentIntakeTests.test_correction_of_previous_topic_not_discarded) ... ok
+test_education_payment_intent (tests.test_intent_intake.IntentIntakeTests.test_education_payment_intent) ... ok
+test_historical_topic_focus (tests.test_intent_intake.IntentIntakeTests.test_historical_topic_focus) ... ok
+test_intent_development_challenge (tests.test_intent_intake.IntentIntakeTests.test_intent_development_challenge) ... ok
+test_pair_requires_scope_and_nearby_cues (tests.test_intent_intake.IntentIntakeTests.test_pair_requires_scope_and_nearby_cues) ... ok
+test_protect_common_words_from_typo_recovery (tests.test_intent_intake.IntentIntakeTests.test_protect_common_words_from_typo_recovery) ... ok
+test_schedule_intent_in_three_languages (tests.test_intent_intake.IntentIntakeTests.test_schedule_intent_in_three_languages) ... ok
+test_unrelated_current_question_does_not_route_to_old_topic (tests.test_intent_intake.IntentIntakeTests.test_unrelated_current_question_does_not_route_to_old_topic) ... ok
+test_unresolved_or_uncertain_history_not_discarded (tests.test_intent_intake.IntentIntakeTests.test_unresolved_or_uncertain_history_not_discarded) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.301s
+
+OK

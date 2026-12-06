@@ -1,0 +1,10 @@
+﻿Task ID,Sprint,Story,Task,Owner role,Estimated hours (planning assumption),Technical state,Evidence
+S6-T01,6,US13,"Business-hours calendar, holidays and department deadlines",Backend Developer,,Done,app/business_time.py; app/features.py
+S6-T02,6,US13,"Due-soon and overdue states, queue badges, Response target filter and ordering",Backend Developer / Frontend Developer,,Done,app/server.py; static/app.js
+S6-T03,6,US13,"Reminder job: one staff reminder per overdue cycle, reminder panel, optional email",Backend Developer,,Done,app/scheduler.py; static/features.js
+S6-T04,6,US13,Administrator response-target and holiday settings with recalculation,Full-stack Developer,,Done,app/features.py; static/features.js
+S6-T05,6,US14,Attachment validation and private storage,Full-stack Developer,,Done,app/attachments.py; app/schema.sql
+S6-T06,6,US14,Upload at submission and in the details dialog; download for owner and support,Full-stack Developer,,Done,static/app.js; static/features.js; app/server.py
+S6-T07,6,US13-US14,Automated tests for SLA and attachments (17 tests),QA Tester,,Done,tests/test_sprint6_7.py
+S6-T08,6,US13-US14,Browser check and evidence screenshots,QA Tester,,Done,scripts/sprint6_7_ui_check.py; docs/evidence/sprint6_7_ui_check.json; docs/evidence/sprint6/
+S6-T09,6,Management,Prepare Sprint 6 report and documentation alignment,Product Owner / Scrum Master,,Done,docs/sprint_6/report.md; docs/reports/Sprint_6_Report.pdf

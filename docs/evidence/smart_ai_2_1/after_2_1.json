@@ -1,0 +1,393 @@
+{
+  "threshold": 0.65,
+  "model_version": "nb-2dc33a68aede",
+  "intake_revision": "smart-intake-2.1",
+  "groups": {
+    "romanized": {
+      "total": 8,
+      "clear": 8,
+      "correct_auto": 7,
+      "expected_review": 0,
+      "correct_review": 0,
+      "wrong_auto": 0,
+      "clear_review": 1
+    },
+    "all": {
+      "total": 24,
+      "clear": 16,
+      "correct_auto": 13,
+      "expected_review": 8,
+      "correct_review": 8,
+      "wrong_auto": 0,
+      "clear_review": 3
+    },
+    "context": {
+      "total": 8,
+      "clear": 8,
+      "correct_auto": 6,
+      "expected_review": 0,
+      "correct_review": 0,
+      "wrong_auto": 0,
+      "clear_review": 2
+    },
+    "review": {
+      "total": 8,
+      "clear": 0,
+      "correct_auto": 0,
+      "expected_review": 8,
+      "correct_review": 8,
+      "wrong_auto": 0,
+      "clear_review": 0
+    }
+  },
+  "results": [
+    {
+      "group": "romanized",
+      "text": "Ne mogu voiti v pochtu, zabyl parol.",
+      "expected_department": "it",
+      "auto_routed_department": "it",
+      "suggested_code": "it",
+      "confidence": 0.942518,
+      "review_required": false,
+      "matched_terms": [
+        "email",
+        "forgot",
+        "login",
+        "password"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "romanized",
+      "text": "Stipendiya ne prishla na bankovskuyu kartu.",
+      "expected_department": "finance",
+      "auto_routed_department": "finance",
+      "suggested_code": "finance",
+      "confidence": 0.807224,
+      "review_required": false,
+      "matched_terms": [
+        "bank",
+        "scholarship"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "romanized",
+      "text": "Kak ispravit otsenki v transkripte?",
+      "expected_department": "academic",
+      "auto_routed_department": null,
+      "suggested_code": "academic",
+      "confidence": 0.636832,
+      "review_required": false,
+      "matched_terms": [
+        "grade",
+        "transcript"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "romanized",
+      "text": "Nuzhna zapis k vrachu, silnyi kashel.",
+      "expected_department": "health",
+      "auto_routed_department": "health",
+      "suggested_code": "health",
+      "confidence": 0.859428,
+      "review_required": false,
+      "matched_terms": [
+        "appointment",
+        "cough",
+        "doctor"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "romanized",
+      "text": "qupiyasozimdi umytyp qaldym, poshtama kire almaimyn",
+      "expected_department": "it",
+      "auto_routed_department": "it",
+      "suggested_code": "it",
+      "confidence": 0.942518,
+      "review_required": false,
+      "matched_terms": [
+        "email",
+        "forgot",
+        "login",
+        "password"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "romanized",
+      "text": "shakirtaqym bank kartama tuspedi",
+      "expected_department": "finance",
+      "auto_routed_department": "finance",
+      "suggested_code": "finance",
+      "confidence": 0.807224,
+      "review_required": false,
+      "matched_terms": [
+        "bank",
+        "scholarship"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "romanized",
+      "text": "emtihan bagalary transkriptte qate",
+      "expected_department": "academic",
+      "auto_routed_department": "academic",
+      "suggested_code": "academic",
+      "confidence": 0.815673,
+      "review_required": false,
+      "matched_terms": [
+        "exam",
+        "grade",
+        "transcript"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "romanized",
+      "text": "darigerge jazylu kerek, basym auyryp tur",
+      "expected_department": "health",
+      "auto_routed_department": "health",
+      "suggested_code": "health",
+      "confidence": 0.889028,
+      "review_required": false,
+      "matched_terms": [
+        "appointment",
+        "doctor",
+        "headache"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "context",
+      "text": "The money was taken from my card twice for my studies.",
+      "expected_department": "finance",
+      "auto_routed_department": "finance",
+      "suggested_code": "finance",
+      "confidence": 0.821209,
+      "review_required": false,
+      "matched_terms": [
+        "overpayment",
+        "tuition",
+        "twice"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "context",
+      "text": "My mark for the final assessment was recorded incorrectly.",
+      "expected_department": "academic",
+      "auto_routed_department": "academic",
+      "suggested_code": "academic",
+      "confidence": 0.735985,
+      "review_required": false,
+      "matched_terms": [
+        "exam",
+        "grade",
+        "recorded"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "context",
+      "text": "The screen in the lecture room stays black when I plug in the display cable.",
+      "expected_department": "it",
+      "auto_routed_department": "it",
+      "suggested_code": "it",
+      "confidence": 0.761261,
+      "review_required": false,
+      "matched_terms": [
+        "black",
+        "cable",
+        "display",
+        "lecture",
+        "screen"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "context",
+      "text": "I feel nauseous and my stomach hurts.",
+      "expected_department": "health",
+      "auto_routed_department": "health",
+      "suggested_code": "health",
+      "confidence": 0.78821,
+      "review_required": false,
+      "matched_terms": [
+        "feel",
+        "nauseous",
+        "pain",
+        "stomach"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "context",
+      "text": "Не могу открыть электронный дневник, забыл код доступа.",
+      "expected_department": "it",
+      "auto_routed_department": "it",
+      "suggested_code": "it",
+      "confidence": 0.851816,
+      "review_required": false,
+      "matched_terms": [
+        "forgot",
+        "password",
+        "portal"
+      ],
+      "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved."
+    },
+    {
+      "group": "context",
+      "text": "Списали деньги дважды за обучение.",
+      "expected_department": "finance",
+      "auto_routed_department": "finance",
+      "suggested_code": "finance",
+      "confidence": 0.743905,
+      "review_required": false,
+      "matched_terms": [
+        "overpayment",
+        "tuition"
+      ],
+      "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved."
+    },
+    {
+      "group": "context",
+      "text": "Қорытынды баллым ведомоста дұрыс емес.",
+      "expected_department": "academic",
+      "auto_routed_department": null,
+      "suggested_code": "academic",
+      "confidence": 0.478566,
+      "review_required": false,
+      "matched_terms": [
+        "grade",
+        "record"
+      ],
+      "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved."
+    },
+    {
+      "group": "context",
+      "text": "Ішім ауырып, жүрегім айнып тұр.",
+      "expected_department": "health",
+      "auto_routed_department": null,
+      "suggested_code": "health",
+      "confidence": 0.590132,
+      "review_required": false,
+      "matched_terms": [
+        "nausea",
+        "sick",
+        "stomach"
+      ],
+      "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved."
+    },
+    {
+      "group": "review",
+      "text": "Salem, komektesinizshi",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "academic",
+      "confidence": 0.25,
+      "review_required": true,
+      "matched_terms": [],
+      "reason": "Too little known topic evidence. A staff member should review this request."
+    },
+    {
+      "group": "review",
+      "text": "Privet, ne znayu chto delat",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "academic",
+      "confidence": 0.25,
+      "review_required": true,
+      "matched_terms": [],
+      "reason": "Too little known topic evidence. A staff member should review this request."
+    },
+    {
+      "group": "review",
+      "text": "Moy parol",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "it",
+      "confidence": 0.49,
+      "review_required": true,
+      "matched_terms": [
+        "password"
+      ],
+      "reason": "Too little known topic evidence. A staff member should review this request."
+    },
+    {
+      "group": "review",
+      "text": "I have a problem with my campus life.",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "it",
+      "confidence": 0.385926,
+      "review_required": true,
+      "matched_terms": [
+        "campus"
+      ],
+      "reason": "Too little known topic evidence. A staff member should review this request."
+    },
+    {
+      "group": "review",
+      "text": "Ne mogu voiti v pochtu, zabyl parol. I also need a tuition refund.",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "it",
+      "confidence": 0.49,
+      "review_required": true,
+      "matched_terms": [
+        "email",
+        "forgot",
+        "login",
+        "password",
+        "refund",
+        "tuition"
+      ],
+      "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+    },
+    {
+      "group": "review",
+      "text": "shakirtaqym bank kartama tuspedi zhane emtihan bagalary transkriptte qate",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "academic",
+      "confidence": 0.478454,
+      "review_required": true,
+      "matched_terms": [
+        "bank",
+        "exam",
+        "grade",
+        "scholarship",
+        "transcript"
+      ],
+      "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+    },
+    {
+      "group": "review",
+      "text": "Can you arrange a dormitory room?",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "academic",
+      "confidence": 0.307242,
+      "review_required": true,
+      "matched_terms": [
+        "arrange"
+      ],
+      "reason": "Too little known topic evidence. A staff member should review this request."
+    },
+    {
+      "group": "review",
+      "text": "I need advice about a bus ticket.",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "academic",
+      "confidence": 0.25,
+      "review_required": true,
+      "matched_terms": [],
+      "reason": "Too little known topic evidence. A staff member should review this request."
+    }
+  ],
+  "scope": "Synthetic context and romanized-language development challenge, not independent real-world validation. Routing only; not emergency evaluation."
+}

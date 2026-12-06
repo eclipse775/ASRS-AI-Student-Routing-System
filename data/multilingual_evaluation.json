@@ -1,0 +1,290 @@
+[
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": "it",
+    "text": "Забыла пароль от почтового ящика, не получается авторизоваться."
+  },
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": "it",
+    "text": "В компьютерном классе не печатает принтер, пишет ошибку печати."
+  },
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": "it",
+    "text": "На ноутбуке постоянно пропадает подключение к беспроводной сети."
+  },
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": "finance",
+    "text": "Когда перечислят стипендию на банковскую карту?"
+  },
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": "finance",
+    "text": "В квитанции за обучение указана неверная сумма оплаты."
+  },
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": "finance",
+    "text": "Хочу вернуть деньги за переплату по счету за обучение."
+  },
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": "academic",
+    "text": "В расписании пересекаются две лекции, как поменять группу?"
+  },
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": "academic",
+    "text": "Нужен официальный транскрипт с оценками и кредитами."
+  },
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": "academic",
+    "text": "Как записаться на электив и узнать сроки регистрации?"
+  },
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": "health",
+    "text": "Хочу записаться к врачу в клинику на консультацию."
+  },
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": "health",
+    "text": "У меня температура и кашель, нужна медсестра."
+  },
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": "health",
+    "text": "Где получить медицинскую справку после осмотра?"
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": "it",
+    "text": "Ноутбугым сымсыз желіге қосылмай тұр."
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": "it",
+    "text": "Электрондық поштамның құпиясөзін ұмытып қалдым."
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": "it",
+    "text": "Компьютердегі принтер құжаттарды басып шығармайды."
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": "finance",
+    "text": "Шәкіртақым банк картасына әлі түскен жоқ."
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": "finance",
+    "text": "Оқу ақысын төлегенім туралы түбіртек қажет."
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": "finance",
+    "text": "Артық төлемді қайтару үшін шотты тексеріңіз."
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": "academic",
+    "text": "Сабақтардың кестесінде екі дәріс бір уақытта тұр."
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": "academic",
+    "text": "Транскриптімдегі бағалар мен кредиттерді тексеру керек."
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": "academic",
+    "text": "Таңдау пәніне тіркелудің соңғы мерзімі қашан?"
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": "health",
+    "text": "Дәрігерге қаралу үшін емханаға жазылғым келеді."
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": "health",
+    "text": "Дене қызуым көтеріліп, жөтелім бар, медбике керек."
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": "health",
+    "text": "Медициналық анықтаманы тексеруден кейін алуға бола ма?"
+  },
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": null,
+    "text": "Здравствуйте, у меня есть вопрос, не знаю к кому обратиться."
+  },
+  {
+    "group": "targeted",
+    "language": "ru",
+    "expected_department": null,
+    "text": "Интернет интернет интернет интернет."
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": null,
+    "text": "Сәлеметсіз бе, маған бір нәрсе бойынша көмек керек."
+  },
+  {
+    "group": "targeted",
+    "language": "kk",
+    "expected_department": null,
+    "text": "Төлем төлем төлем төлем."
+  },
+  {
+    "group": "targeted",
+    "language": "en",
+    "expected_department": null,
+    "text": "Please help, I am not sure who to contact."
+  },
+  {
+    "group": "targeted",
+    "language": "en",
+    "expected_department": null,
+    "text": "wifi wifi wifi wifi wifi wifi"
+  },
+  {
+    "group": "supplemental",
+    "language": "ru",
+    "expected_department": "it",
+    "text": "Портал не открывается, после сброса пароля снова ошибка входа."
+  },
+  {
+    "group": "supplemental",
+    "language": "ru",
+    "expected_department": "finance",
+    "text": "Скидку не учли в счете, хотя я внесла платеж."
+  },
+  {
+    "group": "supplemental",
+    "language": "ru",
+    "expected_department": "academic",
+    "text": "В транскрипте не хватает кредитов по завершенному предмету."
+  },
+  {
+    "group": "supplemental",
+    "language": "ru",
+    "expected_department": "health",
+    "text": "Нужна консультация психолога, беспокоит тревожность."
+  },
+  {
+    "group": "supplemental",
+    "language": "kk",
+    "expected_department": "it",
+    "text": "Принтердің қатесі шығып, компьютерден құжат басып шығара алмаймын."
+  },
+  {
+    "group": "supplemental",
+    "language": "kk",
+    "expected_department": "finance",
+    "text": "Грантқа өтініш бердім, шәкіртақының төлемі қашан болады?"
+  },
+  {
+    "group": "supplemental",
+    "language": "kk",
+    "expected_department": "academic",
+    "text": "Емтиханға тіркелу кезінде пәннің бағасы көрсетілмеді."
+  },
+  {
+    "group": "supplemental",
+    "language": "kk",
+    "expected_department": "health",
+    "text": "Емханаға барып екпе туралы дәрігерден сұрағым келеді."
+  },
+  {
+    "group": "supplemental",
+    "language": "mixed",
+    "expected_department": "it",
+    "text": "Wi-Fi работает, бірақ порталға кіре алмаймын, құпиясөзді қабылдамайды."
+  },
+  {
+    "group": "supplemental",
+    "language": "mixed",
+    "expected_department": "finance",
+    "text": "Төлем туралы receipt қайда, банк картасынан ақша алынды."
+  },
+  {
+    "group": "supplemental",
+    "language": "mixed",
+    "expected_department": "academic",
+    "text": "Мой transcript содержит неправильные оценки и кредиты."
+  },
+  {
+    "group": "supplemental",
+    "language": "mixed",
+    "expected_department": "health",
+    "text": "У меня anxiety, хочу поговорить с психологом."
+  },
+  {
+    "group": "supplemental",
+    "language": "ru",
+    "expected_department": null,
+    "text": "Пароль и расписание экзамена, плюс стипендия и кашель."
+  },
+  {
+    "group": "supplemental",
+    "language": "ru",
+    "expected_department": null,
+    "text": "Пароль не работает и не пришла стипендия."
+  },
+  {
+    "group": "supplemental",
+    "language": "ru",
+    "expected_department": null,
+    "text": "Мне нужно узнать про кредит."
+  },
+  {
+    "group": "supplemental",
+    "language": "ru",
+    "expected_department": null,
+    "text": "Здравствуйте, хочу узнать когда можно прийти."
+  },
+  {
+    "group": "supplemental",
+    "language": "ru",
+    "expected_department": null,
+    "text": "Нужна справка."
+  },
+  {
+    "group": "supplemental",
+    "language": "kk",
+    "expected_department": null,
+    "text": "Қалай көмектесе аласыз?"
+  }
+]

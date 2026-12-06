@@ -329,3 +329,6 @@ dialog[open] .timeline-item:nth-child(n+4){animation-delay:.15s}
   body .workspace .sidebar{display:none}
   body .content{padding:0}
 }
+
+/* Preserve a visible, circular keyboard focus on the close control. */
+.close:focus-visible{border-radius:50%;outline:2px solid var(--green);outline-offset:3px}

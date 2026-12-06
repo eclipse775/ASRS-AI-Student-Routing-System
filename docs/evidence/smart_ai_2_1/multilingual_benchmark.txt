@@ -1,0 +1,3 @@
+targeted {"clear": 24, "correct_auto": 21, "wrong_auto": 0, "clear_review": 3, "unclear": 6, "unclear_review": 6}
+all {"clear": 36, "correct_auto": 32, "wrong_auto": 0, "clear_review": 4, "unclear": 12, "unclear_review": 12}
+supplemental {"clear": 12, "correct_auto": 11, "wrong_auto": 0, "clear_review": 1, "unclear": 6, "unclear_review": 6}

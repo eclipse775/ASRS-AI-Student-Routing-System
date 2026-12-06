@@ -1,0 +1,10 @@
+﻿Task ID,Sprint,Story,Task,Owner role,Estimated hours (planning assumption),Technical state,Evidence
+S7-T01,7,US15,Append-only hash-chained audit writes and database triggers,Backend Developer,,Done,app/audit.py; app/schema.sql
+S7-T02,7,US15,"Audit search, pagination, chain verification and CSV export",Backend Developer,,Done,app/features.py; app/server.py
+S7-T03,7,US15,Administrator audit page,Frontend Developer,,Done,static/features.js
+S7-T04,7,US15,Label automatic actions as System (automatic),Backend Developer,,Done,app/features.py
+S7-T05,7,US16,Retention setting and scheduled anonymization,Backend Developer,,Done,app/privacy.py; app/scheduler.py; app/features.py
+S7-T06,7,US16,Student deletion request and administrator approval,Full-stack Developer,,Done,app/privacy.py; static/features.js
+S7-T07,7,US15-US16,Automated tests for audit and privacy (16 tests),QA Tester,,Done,tests/test_sprint6_7.py
+S7-T08,7,US15-US16,Browser check and evidence screenshots,QA Tester,,Done,scripts/sprint6_7_ui_check.py; docs/evidence/sprint6_7_ui_check.json; docs/evidence/sprint7/
+S7-T09,7,Management,Prepare Sprint 7 report and documentation alignment,Product Owner / Scrum Master,,Done,docs/sprint_7/report.md; docs/reports/Sprint_7_Report.pdf

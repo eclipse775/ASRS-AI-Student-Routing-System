@@ -1,0 +1,85 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "US14 attachment sent with a new request is stored",
+      "passed": true,
+      "detail": "[('sprint6_7_check.png', 'image/png')]"
+    },
+    {
+      "name": "US14 student dialog lists the file with a Download button",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "US13 reminder job notifies staff once even when run twice",
+      "passed": true,
+      "detail": "1 notice(s) for 1 staff"
+    },
+    {
+      "name": "US13 support queue shows the reminder, an Overdue badge and a Due-soon badge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "US13 Overdue filter shows the overdue request only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "US14 support sees the attachment in the request details",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "US14 downloaded file is identical to the uploaded file",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "US15 audit page verifies the hash chain and labels automatic actions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "US15 CSV export downloads",
+      "passed": true,
+      "detail": "campus-route-audit.csv"
+    },
+    {
+      "name": "US13 response targets tab shows business hours and department targets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "US16 student sees the deletion request as pending",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "US16 administrator sees the pending request with Approve and Deny",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "US16 approval anonymizes all the student's requests and removes attachments",
+      "passed": true,
+      "detail": "4 anonymized"
+    },
+    {
+      "name": "US16 account becomes Former student and cannot sign in again",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "US16 audit log keeps the deletion events and the chain stays valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "US16 deleted student cannot sign in",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

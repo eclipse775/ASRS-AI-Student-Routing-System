@@ -1,0 +1,4 @@
+intent {"total": 24, "clear": 24, "correct_auto": 20, "expected_review": 0, "correct_review": 0, "wrong_auto": 0, "clear_review": 4}
+all {"total": 40, "clear": 28, "correct_auto": 24, "expected_review": 12, "correct_review": 12, "wrong_auto": 0, "clear_review": 4}
+focus {"total": 8, "clear": 4, "correct_auto": 4, "expected_review": 4, "correct_review": 4, "wrong_auto": 0, "clear_review": 0}
+review {"total": 8, "clear": 0, "correct_auto": 0, "expected_review": 8, "correct_review": 8, "wrong_auto": 0, "clear_review": 0}

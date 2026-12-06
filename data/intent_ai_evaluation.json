@@ -1,0 +1,202 @@
+[
+  {
+    "group": "intent",
+    "text": "My bank card was debited for the same amount two times for my studies.",
+    "expected_department": "finance"
+  },
+  {
+    "group": "intent",
+    "text": "I paid for the semester but the money has not been credited to my balance.",
+    "expected_department": "finance"
+  },
+  {
+    "group": "intent",
+    "text": "Can I pay the cost of my studies in three parts?",
+    "expected_department": "finance"
+  },
+  {
+    "group": "intent",
+    "text": "The monthly allowance for studying never reached my card.",
+    "expected_department": "finance"
+  },
+  {
+    "group": "intent",
+    "text": "The sign-in page keeps sending me back to the same screen.",
+    "expected_department": "it"
+  },
+  {
+    "group": "intent",
+    "text": "I cannot get past the verification code on the sign in page.",
+    "expected_department": "it"
+  },
+  {
+    "group": "intent",
+    "text": "My device sees the wireless access point but fails to establish a link.",
+    "expected_department": "it"
+  },
+  {
+    "group": "intent",
+    "text": "The print job is stuck in the queue and the pages never come out.",
+    "expected_department": "it"
+  },
+  {
+    "group": "intent",
+    "text": "The times of two of my classes overlap in the same slot.",
+    "expected_department": "academic"
+  },
+  {
+    "group": "intent",
+    "text": "I want to switch to a different field of study next semester.",
+    "expected_department": "academic"
+  },
+  {
+    "group": "intent",
+    "text": "My final mark does not appear on the official record of my studies.",
+    "expected_department": "academic"
+  },
+  {
+    "group": "intent",
+    "text": "I want to remove a subject from my list of registered subjects.",
+    "expected_department": "academic"
+  },
+  {
+    "group": "intent",
+    "text": "My throat hurts and it is painful to swallow.",
+    "expected_department": "health"
+  },
+  {
+    "group": "intent",
+    "text": "I feel dizzy whenever I stand up and would like to see someone at the clinic.",
+    "expected_department": "health"
+  },
+  {
+    "group": "intent",
+    "text": "I need someone to talk to about my mental wellbeing.",
+    "expected_department": "health"
+  },
+  {
+    "group": "intent",
+    "text": "I need a note from a physician confirming that I was ill.",
+    "expected_department": "health"
+  },
+  {
+    "group": "focus",
+    "text": "My tuition refund was resolved, but now I cannot sign in to my email account.",
+    "expected_department": "it"
+  },
+  {
+    "group": "focus",
+    "text": "The wifi network is fixed, but I still need to appeal my exam grade.",
+    "expected_department": "academic"
+  },
+  {
+    "group": "focus",
+    "text": "My exam grade issue is resolved. However, my scholarship payment is missing.",
+    "expected_department": "finance"
+  },
+  {
+    "group": "focus",
+    "text": "The portal password problem has been solved, but I need to book an appointment with a doctor.",
+    "expected_department": "health"
+  },
+  {
+    "group": "focus",
+    "text": "The problem with my tuition payment is not resolved, but I also need a portal password reset.",
+    "expected_department": null
+  },
+  {
+    "group": "focus",
+    "text": "The wifi is still not fixed, but I need a refund for tuition.",
+    "expected_department": null
+  },
+  {
+    "group": "focus",
+    "text": "My exam grade was corrected but is wrong again. I also need a doctor appointment.",
+    "expected_department": null
+  },
+  {
+    "group": "focus",
+    "text": "My scholarship payment is fixed, but I have another question.",
+    "expected_department": null
+  },
+  {
+    "group": "intent",
+    "text": "С моей карты повторно сняли одну и ту же сумму за обучение.",
+    "expected_department": "finance"
+  },
+  {
+    "group": "intent",
+    "text": "Я хочу платить за учебу несколькими частями.",
+    "expected_department": "finance"
+  },
+  {
+    "group": "intent",
+    "text": "Не могу пройти проверку кода при входе в личный кабинет.",
+    "expected_department": "it"
+  },
+  {
+    "group": "intent",
+    "text": "Два занятия стоят на одно и то же время.",
+    "expected_department": "academic"
+  },
+  {
+    "group": "intent",
+    "text": "У меня болит горло и трудно глотать.",
+    "expected_department": "health"
+  },
+  {
+    "group": "intent",
+    "text": "Оқу ақысын бірнеше бөлікке бөліп төлей аламын ба?",
+    "expected_department": "finance"
+  },
+  {
+    "group": "intent",
+    "text": "Екі сабағым бір уақытта өтіп жатыр.",
+    "expected_department": "academic"
+  },
+  {
+    "group": "intent",
+    "text": "Тамағым ауырып, жұтыну қиын болып тұр.",
+    "expected_department": "health"
+  },
+  {
+    "group": "review",
+    "text": "My card is blue and the screen looks nice.",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "I need to change my phone number.",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "Can you tell me the cost of a bus ticket in three parts?",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "The queue is long and I have to wait.",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "The wifi issue is not fixed but I also need to ask about my exam grade.",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "Can you book me a table for two?",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "I want to change my name.",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "I paid tuition and need a refund; my email password is also broken.",
+    "expected_department": null
+  }
+]

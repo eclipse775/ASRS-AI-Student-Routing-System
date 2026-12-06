@@ -1,0 +1,122 @@
+[
+  {
+    "group": "romanized",
+    "text": "Ne mogu voiti v pochtu, zabyl parol.",
+    "expected_department": "it"
+  },
+  {
+    "group": "romanized",
+    "text": "Stipendiya ne prishla na bankovskuyu kartu.",
+    "expected_department": "finance"
+  },
+  {
+    "group": "romanized",
+    "text": "Kak ispravit otsenki v transkripte?",
+    "expected_department": "academic"
+  },
+  {
+    "group": "romanized",
+    "text": "Nuzhna zapis k vrachu, silnyi kashel.",
+    "expected_department": "health"
+  },
+  {
+    "group": "romanized",
+    "text": "qupiyasozimdi umytyp qaldym, poshtama kire almaimyn",
+    "expected_department": "it"
+  },
+  {
+    "group": "romanized",
+    "text": "shakirtaqym bank kartama tuspedi",
+    "expected_department": "finance"
+  },
+  {
+    "group": "romanized",
+    "text": "emtihan bagalary transkriptte qate",
+    "expected_department": "academic"
+  },
+  {
+    "group": "romanized",
+    "text": "darigerge jazylu kerek, basym auyryp tur",
+    "expected_department": "health"
+  },
+  {
+    "group": "context",
+    "text": "The money was taken from my card twice for my studies.",
+    "expected_department": "finance"
+  },
+  {
+    "group": "context",
+    "text": "My mark for the final assessment was recorded incorrectly.",
+    "expected_department": "academic"
+  },
+  {
+    "group": "context",
+    "text": "The screen in the lecture room stays black when I plug in the display cable.",
+    "expected_department": "it"
+  },
+  {
+    "group": "context",
+    "text": "I feel nauseous and my stomach hurts.",
+    "expected_department": "health"
+  },
+  {
+    "group": "context",
+    "text": "Не могу открыть электронный дневник, забыл код доступа.",
+    "expected_department": "it"
+  },
+  {
+    "group": "context",
+    "text": "Списали деньги дважды за обучение.",
+    "expected_department": "finance"
+  },
+  {
+    "group": "context",
+    "text": "Қорытынды баллым ведомоста дұрыс емес.",
+    "expected_department": "academic"
+  },
+  {
+    "group": "context",
+    "text": "Ішім ауырып, жүрегім айнып тұр.",
+    "expected_department": "health"
+  },
+  {
+    "group": "review",
+    "text": "Salem, komektesinizshi",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "Privet, ne znayu chto delat",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "Moy parol",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "I have a problem with my campus life.",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "Ne mogu voiti v pochtu, zabyl parol. I also need a tuition refund.",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "shakirtaqym bank kartama tuspedi zhane emtihan bagalary transkriptte qate",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "Can you arrange a dormitory room?",
+    "expected_department": null
+  },
+  {
+    "group": "review",
+    "text": "I need advice about a bus ticket.",
+    "expected_department": null
+  }
+]

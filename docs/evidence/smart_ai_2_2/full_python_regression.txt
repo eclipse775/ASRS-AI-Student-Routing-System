@@ -1,0 +1,10 @@
+Command: python -m unittest discover -s tests
+File descriptor limit: 4096
+Exit status: 0
+----------------------------------------------------------------------
+Ran 260 tests in 144.674s
+
+OK
+Classification: 40/40 correct (100.0%); auto-routing: 40/40
+
+Note: The full run emitted SQLite ResourceWarning messages about unclosed connections, but no test failures.

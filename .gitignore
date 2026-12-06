@@ -7,3 +7,11 @@ __pycache__/
 *.sqlite3-wal
 node_modules/
 .coverage
+
+.DS_Store
+.idea/
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm

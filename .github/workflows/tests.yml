@@ -12,9 +12,10 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: Unpack published ASRS source
-        run: unzip -q ASRS_Public_Source.zip -d "$RUNNER_TEMP/asrs"
-      - name: Test published ASRS source
-        run: |
-          cd "$RUNNER_TEMP/asrs/ASRS"
-          python -m unittest discover -s tests -v
+      - name: Test current repository source
+        run: python -m unittest discover -s tests -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Student search and filter unit tests
+        run: node --test tests/test_us10.cjs

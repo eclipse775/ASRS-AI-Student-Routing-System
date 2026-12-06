@@ -1,0 +1,56 @@
+test_US1_high_confidence_routes_to_correct_department (tests.test_acceptance.AcceptanceTests.test_US1_high_confidence_routes_to_correct_department) ... /tmp/asrs21/app/smart_intake.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f450f5504f0>
+  self.by_length[len(w)].append((w,f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_US1_at_least_90_percent_of_ten_requests_routed_correctly (tests.test_acceptance.AcceptanceTests.test_US1_at_least_90_percent_of_ten_requests_routed_correctly) ... ok
+test_US3_unknown_request_escalates_without_assigning_department (tests.test_acceptance.AcceptanceTests.test_US3_unknown_request_escalates_without_assigning_department) ... ok
+test_US3_admin_threshold_changes_without_code_changes (tests.test_acceptance.AcceptanceTests.test_US3_admin_threshold_changes_without_code_changes) ... /tmp/asrs21/app/smart_intake.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f450f3eb6a0>
+  self.by_length[len(w)].append((w,f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/asrs21/app/smart_intake.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f450f3ebb50>
+  self.by_length[len(w)].append((w,f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/asrs21/app/smart_intake.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f450f3eb880>
+  self.by_length[len(w)].append((w,f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/asrs21/app/smart_intake.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f450f3ebd30>
+  self.by_length[len(w)].append((w,f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/asrs21/app/smart_intake.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f450f3ebf10>
+  self.by_length[len(w)].append((w,f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/asrs21/app/smart_intake.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f450f3ebe20>
+  self.by_length[len(w)].append((w,f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/asrs21/app/smart_intake.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f450f300130>
+  self.by_length[len(w)].append((w,f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_multilingual_is_preserved_and_safely_escalated_for_future_sprint (tests.test_acceptance.AcceptanceTests.test_multilingual_is_preserved_and_safely_escalated_for_future_sprint) ... ok
+test_training_and_evaluation_are_separate_and_holdout_accuracy (tests.test_acceptance.ModelTests.test_training_and_evaluation_are_separate_and_holdout_accuracy) ... ok
+test_unknown_and_repeated_generic_text_abstains (tests.test_acceptance.ModelTests.test_unknown_and_repeated_generic_text_abstains) ... ok
+test_connection_status_is_verified_only_after_success_and_resets_on_failure (tests.test_gemini.GeminiProviderTests.test_connection_status_is_verified_only_after_success_and_resets_on_failure) ... ok
+test_invalid_schema_scores_codes_and_json_fail_closed (tests.test_gemini.GeminiProviderTests.test_invalid_schema_scores_codes_and_json_fail_closed) ... ok
+test_keys_are_redacted_even_if_provider_echoes_them_in_allowed_fields (tests.test_gemini.GeminiProviderTests.test_keys_are_redacted_even_if_provider_echoes_them_in_allowed_fields) ... ok
+test_missing_key_has_no_outbound_call_and_requires_human_review (tests.test_gemini.GeminiProviderTests.test_missing_key_has_no_outbound_call_and_requires_human_review) ... ok
+test_prompt_is_separate_from_untrusted_request_and_redirects_are_blocked (tests.test_gemini.GeminiProviderTests.test_prompt_is_separate_from_untrusted_request_and_redirects_are_blocked) ... ok
+test_provider_http_errors_do_not_leak_body_or_key_and_are_not_retried (tests.test_gemini.GeminiProviderTests.test_provider_http_errors_do_not_leak_body_or_key_and_are_not_retried) ... /usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f450f300040>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f450f3ebc40>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f450f7f8b80>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_refusal_and_incomplete_output_require_human_review (tests.test_gemini.GeminiProviderTests.test_refusal_and_incomplete_output_require_human_review) ... ok
+test_responses_contract_is_structured_private_and_server_only (tests.test_gemini.GeminiProviderTests.test_responses_contract_is_structured_private_and_server_only) ... ok
+test_timeouts_and_network_errors_require_review (tests.test_gemini.GeminiProviderTests.test_timeouts_and_network_errors_require_review) ... ok
+test_unknown_or_review_decision_never_automatically_assigns_a_department (tests.test_gemini.GeminiProviderTests.test_unknown_or_review_decision_never_automatically_assigns_a_department) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 3.407s
+
+OK
+Classification: 40/40 correct (100.0%); auto-routing: 40/40

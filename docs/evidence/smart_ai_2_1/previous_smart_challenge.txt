@@ -1,0 +1,6 @@
+typos {"total": 16, "clear": 16, "correct_auto": 14, "expected_review": 0, "correct_review": 0, "wrong_auto": 0, "clear_review": 2}
+all {"total": 53, "clear": 40, "correct_auto": 34, "expected_review": 13, "correct_review": 13, "wrong_auto": 0, "clear_review": 6}
+phrases {"total": 16, "clear": 16, "correct_auto": 14, "expected_review": 0, "correct_review": 0, "wrong_auto": 0, "clear_review": 2}
+multiple {"total": 6, "clear": 0, "correct_auto": 0, "expected_review": 6, "correct_review": 6, "wrong_auto": 0, "clear_review": 0}
+unclear {"total": 7, "clear": 0, "correct_auto": 0, "expected_review": 7, "correct_review": 7, "wrong_auto": 0, "clear_review": 0}
+context {"total": 8, "clear": 8, "correct_auto": 6, "expected_review": 0, "correct_review": 0, "wrong_auto": 0, "clear_review": 2}

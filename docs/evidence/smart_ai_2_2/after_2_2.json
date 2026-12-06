@@ -1,0 +1,641 @@
+{
+  "threshold": 0.65,
+  "model_version": "nb-2dc33a68aede",
+  "intake_revision": "smart-intake-2.2",
+  "groups": {
+    "intent": {
+      "total": 24,
+      "clear": 24,
+      "correct_auto": 20,
+      "expected_review": 0,
+      "correct_review": 0,
+      "wrong_auto": 0,
+      "clear_review": 4
+    },
+    "all": {
+      "total": 40,
+      "clear": 28,
+      "correct_auto": 24,
+      "expected_review": 12,
+      "correct_review": 12,
+      "wrong_auto": 0,
+      "clear_review": 4
+    },
+    "focus": {
+      "total": 8,
+      "clear": 4,
+      "correct_auto": 4,
+      "expected_review": 4,
+      "correct_review": 4,
+      "wrong_auto": 0,
+      "clear_review": 0
+    },
+    "review": {
+      "total": 8,
+      "clear": 0,
+      "correct_auto": 0,
+      "expected_review": 8,
+      "correct_review": 8,
+      "wrong_auto": 0,
+      "clear_review": 0
+    }
+  },
+  "results": [
+    {
+      "group": "intent",
+      "text": "My bank card was debited for the same amount two times for my studies.",
+      "expected_department": "finance",
+      "auto_routed_department": "finance",
+      "suggested_code": "finance",
+      "confidence": 0.902263,
+      "review_required": false,
+      "matched_terms": [
+        "amount",
+        "bank",
+        "tuition",
+        "two"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "I paid for the semester but the money has not been credited to my balance.",
+      "expected_department": "finance",
+      "auto_routed_department": "finance",
+      "suggested_code": "finance",
+      "confidence": 0.972296,
+      "review_required": false,
+      "matched_terms": [
+        "balance",
+        "paid",
+        "payment",
+        "semester",
+        "tuition"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "Can I pay the cost of my studies in three parts?",
+      "expected_department": "finance",
+      "auto_routed_department": "finance",
+      "suggested_code": "finance",
+      "confidence": 0.98294,
+      "review_required": false,
+      "matched_terms": [
+        "fee",
+        "installments",
+        "pay",
+        "payment",
+        "tuition"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "The monthly allowance for studying never reached my card.",
+      "expected_department": "finance",
+      "auto_routed_department": "finance",
+      "suggested_code": "finance",
+      "confidence": 0.850879,
+      "review_required": false,
+      "matched_terms": [
+        "monthly",
+        "scholarship",
+        "stipend"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "The sign-in page keeps sending me back to the same screen.",
+      "expected_department": "it",
+      "auto_routed_department": "it",
+      "suggested_code": "it",
+      "confidence": 0.779375,
+      "review_required": false,
+      "matched_terms": [
+        "keeps",
+        "login",
+        "screen",
+        "sending"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "I cannot get past the verification code on the sign in page.",
+      "expected_department": "it",
+      "auto_routed_department": null,
+      "suggested_code": "it",
+      "confidence": 0.595637,
+      "review_required": false,
+      "matched_terms": [
+        "authenticate",
+        "login"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "My device sees the wireless access point but fails to establish a link.",
+      "expected_department": "it",
+      "auto_routed_department": "it",
+      "suggested_code": "it",
+      "confidence": 0.757322,
+      "review_required": false,
+      "matched_terms": [
+        "access",
+        "fails",
+        "wireless"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "The print job is stuck in the queue and the pages never come out.",
+      "expected_department": "it",
+      "auto_routed_department": "it",
+      "suggested_code": "it",
+      "confidence": 0.662835,
+      "review_required": false,
+      "matched_terms": [
+        "print",
+        "printer",
+        "printing"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "The times of two of my classes overlap in the same slot.",
+      "expected_department": "academic",
+      "auto_routed_department": "academic",
+      "suggested_code": "academic",
+      "confidence": 0.790049,
+      "review_required": false,
+      "matched_terms": [
+        "classes",
+        "conflict",
+        "overlap",
+        "schedule",
+        "two"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "I want to switch to a different field of study next semester.",
+      "expected_department": "academic",
+      "auto_routed_department": "academic",
+      "suggested_code": "academic",
+      "confidence": 0.849461,
+      "review_required": false,
+      "matched_terms": [
+        "next",
+        "semester",
+        "study"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "My final mark does not appear on the official record of my studies.",
+      "expected_department": "academic",
+      "auto_routed_department": "academic",
+      "suggested_code": "academic",
+      "confidence": 0.785268,
+      "review_required": false,
+      "matched_terms": [
+        "grade",
+        "official",
+        "record",
+        "transcript"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "I want to remove a subject from my list of registered subjects.",
+      "expected_department": "academic",
+      "auto_routed_department": "academic",
+      "suggested_code": "academic",
+      "confidence": 0.870611,
+      "review_required": false,
+      "matched_terms": [
+        "course",
+        "list",
+        "registration"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "My throat hurts and it is painful to swallow.",
+      "expected_department": "health",
+      "auto_routed_department": null,
+      "suggested_code": "health",
+      "confidence": 0.469258,
+      "review_required": false,
+      "matched_terms": [
+        "illness",
+        "pain"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "I feel dizzy whenever I stand up and would like to see someone at the clinic.",
+      "expected_department": "health",
+      "auto_routed_department": "health",
+      "suggested_code": "health",
+      "confidence": 0.969953,
+      "review_required": false,
+      "matched_terms": [
+        "clinic",
+        "dizzy",
+        "feel",
+        "like",
+        "see"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "I need someone to talk to about my mental wellbeing.",
+      "expected_department": "health",
+      "auto_routed_department": "health",
+      "suggested_code": "health",
+      "confidence": 0.75138,
+      "review_required": false,
+      "matched_terms": [
+        "counseling",
+        "mental",
+        "psychological"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "intent",
+      "text": "I need a note from a physician confirming that I was ill.",
+      "expected_department": "health",
+      "auto_routed_department": "health",
+      "suggested_code": "health",
+      "confidence": 0.937643,
+      "review_required": false,
+      "matched_terms": [
+        "certificate",
+        "doctor",
+        "medical"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "focus",
+      "text": "My tuition refund was resolved, but now I cannot sign in to my email account.",
+      "expected_department": "it",
+      "auto_routed_department": "it",
+      "suggested_code": "it",
+      "confidence": 0.937171,
+      "review_required": false,
+      "matched_terms": [
+        "account",
+        "email",
+        "login"
+      ],
+      "reason": "Classification based on labeled support examples. An explicitly resolved earlier issue was ignored."
+    },
+    {
+      "group": "focus",
+      "text": "The wifi network is fixed, but I still need to appeal my exam grade.",
+      "expected_department": "academic",
+      "auto_routed_department": "academic",
+      "suggested_code": "academic",
+      "confidence": 0.765595,
+      "review_required": false,
+      "matched_terms": [
+        "appeal",
+        "exam",
+        "grade"
+      ],
+      "reason": "Classification based on labeled support examples. An explicitly resolved earlier issue was ignored."
+    },
+    {
+      "group": "focus",
+      "text": "My exam grade issue is resolved. However, my scholarship payment is missing.",
+      "expected_department": "finance",
+      "auto_routed_department": "finance",
+      "suggested_code": "finance",
+      "confidence": 0.95302,
+      "review_required": false,
+      "matched_terms": [
+        "missing",
+        "payment",
+        "scholarship"
+      ],
+      "reason": "Classification based on labeled support examples. An explicitly resolved earlier issue was ignored."
+    },
+    {
+      "group": "focus",
+      "text": "The portal password problem has been solved, but I need to book an appointment with a doctor.",
+      "expected_department": "health",
+      "auto_routed_department": "health",
+      "suggested_code": "health",
+      "confidence": 0.928801,
+      "review_required": false,
+      "matched_terms": [
+        "appointment",
+        "book",
+        "doctor"
+      ],
+      "reason": "Classification based on labeled support examples. An explicitly resolved earlier issue was ignored."
+    },
+    {
+      "group": "focus",
+      "text": "The problem with my tuition payment is not resolved, but I also need a portal password reset.",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "it",
+      "confidence": 0.49,
+      "review_required": true,
+      "matched_terms": [
+        "password",
+        "payment",
+        "portal",
+        "reset",
+        "tuition"
+      ],
+      "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+    },
+    {
+      "group": "focus",
+      "text": "The wifi is still not fixed, but I need a refund for tuition.",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "finance",
+      "confidence": 0.49,
+      "review_required": true,
+      "matched_terms": [
+        "refund",
+        "tuition",
+        "wifi"
+      ],
+      "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+    },
+    {
+      "group": "focus",
+      "text": "My exam grade was corrected but is wrong again. I also need a doctor appointment.",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "health",
+      "confidence": 0.49,
+      "review_required": true,
+      "matched_terms": [
+        "appointment",
+        "doctor",
+        "exam",
+        "grade",
+        "wrong"
+      ],
+      "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+    },
+    {
+      "group": "focus",
+      "text": "My scholarship payment is fixed, but I have another question.",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "academic",
+      "confidence": 0.456988,
+      "review_required": true,
+      "matched_terms": [
+        "another"
+      ],
+      "reason": "Too little known topic evidence. A staff member should review this request."
+    },
+    {
+      "group": "intent",
+      "text": "С моей карты повторно сняли одну и ту же сумму за обучение.",
+      "expected_department": "finance",
+      "auto_routed_department": "finance",
+      "suggested_code": "finance",
+      "confidence": 0.791942,
+      "review_required": false,
+      "matched_terms": [
+        "amount",
+        "tuition"
+      ],
+      "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved."
+    },
+    {
+      "group": "intent",
+      "text": "Я хочу платить за учебу несколькими частями.",
+      "expected_department": "finance",
+      "auto_routed_department": "finance",
+      "suggested_code": "finance",
+      "confidence": 0.894667,
+      "review_required": false,
+      "matched_terms": [
+        "payment",
+        "tuition"
+      ],
+      "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved. Possible spelling variations recognized."
+    },
+    {
+      "group": "intent",
+      "text": "Не могу пройти проверку кода при входе в личный кабинет.",
+      "expected_department": "it",
+      "auto_routed_department": "it",
+      "suggested_code": "it",
+      "confidence": 0.719854,
+      "review_required": false,
+      "matched_terms": [
+        "account",
+        "login"
+      ],
+      "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved. Possible spelling variations recognized."
+    },
+    {
+      "group": "intent",
+      "text": "Два занятия стоят на одно и то же время.",
+      "expected_department": "academic",
+      "auto_routed_department": "academic",
+      "suggested_code": "academic",
+      "confidence": 0.827187,
+      "review_required": false,
+      "matched_terms": [
+        "conflict",
+        "course",
+        "schedule"
+      ],
+      "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved."
+    },
+    {
+      "group": "intent",
+      "text": "У меня болит горло и трудно глотать.",
+      "expected_department": "health",
+      "auto_routed_department": null,
+      "suggested_code": "health",
+      "confidence": 0.469258,
+      "review_required": false,
+      "matched_terms": [
+        "illness",
+        "pain"
+      ],
+      "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved."
+    },
+    {
+      "group": "intent",
+      "text": "Оқу ақысын бірнеше бөлікке бөліп төлей аламын ба?",
+      "expected_department": "finance",
+      "auto_routed_department": "finance",
+      "suggested_code": "finance",
+      "confidence": 0.894667,
+      "review_required": false,
+      "matched_terms": [
+        "payment",
+        "tuition"
+      ],
+      "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved. Possible spelling variations recognized."
+    },
+    {
+      "group": "intent",
+      "text": "Екі сабағым бір уақытта өтіп жатыр.",
+      "expected_department": "academic",
+      "auto_routed_department": "academic",
+      "suggested_code": "academic",
+      "confidence": 0.827187,
+      "review_required": false,
+      "matched_terms": [
+        "conflict",
+        "course",
+        "schedule"
+      ],
+      "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved."
+    },
+    {
+      "group": "intent",
+      "text": "Тамағым ауырып, жұтыну қиын болып тұр.",
+      "expected_department": "health",
+      "auto_routed_department": null,
+      "suggested_code": "health",
+      "confidence": 0.590132,
+      "review_required": false,
+      "matched_terms": [
+        "illness",
+        "pain",
+        "sick"
+      ],
+      "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved."
+    },
+    {
+      "group": "review",
+      "text": "My card is blue and the screen looks nice.",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "it",
+      "confidence": 0.340508,
+      "review_required": true,
+      "matched_terms": [
+        "screen"
+      ],
+      "reason": "Too little known topic evidence. A staff member should review this request."
+    },
+    {
+      "group": "review",
+      "text": "I need to change my phone number.",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "academic",
+      "confidence": 0.409929,
+      "review_required": true,
+      "matched_terms": [
+        "change"
+      ],
+      "reason": "Too little known topic evidence. A staff member should review this request."
+    },
+    {
+      "group": "review",
+      "text": "Can you tell me the cost of a bus ticket in three parts?",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "academic",
+      "confidence": 0.25,
+      "review_required": true,
+      "matched_terms": [],
+      "reason": "Too little known topic evidence. A staff member should review this request."
+    },
+    {
+      "group": "review",
+      "text": "The queue is long and I have to wait.",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "academic",
+      "confidence": 0.25,
+      "review_required": true,
+      "matched_terms": [],
+      "reason": "Too little known topic evidence. A staff member should review this request."
+    },
+    {
+      "group": "review",
+      "text": "The wifi issue is not fixed but I also need to ask about my exam grade.",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "academic",
+      "confidence": 0.49,
+      "review_required": true,
+      "matched_terms": [
+        "exam",
+        "grade",
+        "wifi"
+      ],
+      "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+    },
+    {
+      "group": "review",
+      "text": "Can you book me a table for two?",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "health",
+      "confidence": 0.378403,
+      "review_required": false,
+      "matched_terms": [
+        "book",
+        "two"
+      ],
+      "reason": "Classification based on labeled support examples."
+    },
+    {
+      "group": "review",
+      "text": "I want to change my name.",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "academic",
+      "confidence": 0.409929,
+      "review_required": true,
+      "matched_terms": [
+        "change"
+      ],
+      "reason": "Too little known topic evidence. A staff member should review this request."
+    },
+    {
+      "group": "review",
+      "text": "I paid tuition and need a refund; my email password is also broken.",
+      "expected_department": null,
+      "auto_routed_department": null,
+      "suggested_code": "finance",
+      "confidence": 0.49,
+      "review_required": true,
+      "matched_terms": [
+        "broken",
+        "email",
+        "paid",
+        "password",
+        "payment",
+        "refund",
+        "tuition"
+      ],
+      "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+    }
+  ],
+  "scope": "Synthetic compositional-intent and current-topic development challenge, not independent real-world validation. Routing only; not emergency evaluation."
+}

@@ -1,0 +1,225 @@
+[
+  {
+    "group": "romanized",
+    "text": "Ne mogu voiti v pochtu, zabyl parol.",
+    "expected": "it",
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": []
+  },
+  {
+    "group": "romanized",
+    "text": "Stipendiya ne prishla na bankovskuyu kartu.",
+    "expected": "finance",
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": []
+  },
+  {
+    "group": "romanized",
+    "text": "Kak ispravit otsenki v transkripte?",
+    "expected": "academic",
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": []
+  },
+  {
+    "group": "romanized",
+    "text": "Nuzhna zapis k vrachu, silnyi kashel.",
+    "expected": "health",
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": []
+  },
+  {
+    "group": "romanized",
+    "text": "qupiyasozimdi umytyp qaldym, poshtama kire almaimyn",
+    "expected": "it",
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": []
+  },
+  {
+    "group": "romanized",
+    "text": "shakirtaqym bank kartama tuspedi",
+    "expected": "finance",
+    "actual": null,
+    "confidence": 0.49,
+    "matched_terms": [
+      "bank"
+    ]
+  },
+  {
+    "group": "romanized",
+    "text": "emtihan bagalary transkriptte qate",
+    "expected": "academic",
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": []
+  },
+  {
+    "group": "romanized",
+    "text": "darigerge jazylu kerek, basym auyryp tur",
+    "expected": "health",
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": []
+  },
+  {
+    "group": "context",
+    "text": "The money was taken from my card twice for my studies.",
+    "expected": "finance",
+    "actual": null,
+    "confidence": 0.34526,
+    "matched_terms": [
+      "twice"
+    ]
+  },
+  {
+    "group": "context",
+    "text": "My mark for the final assessment was recorded incorrectly.",
+    "expected": "academic",
+    "actual": null,
+    "confidence": 0.346475,
+    "matched_terms": [
+      "recorded"
+    ]
+  },
+  {
+    "group": "context",
+    "text": "The screen in the lecture room stays black when I plug in the display cable.",
+    "expected": "it",
+    "actual": "it",
+    "confidence": 0.761261,
+    "matched_terms": [
+      "black",
+      "cable",
+      "display",
+      "lecture",
+      "screen"
+    ]
+  },
+  {
+    "group": "context",
+    "text": "I feel nauseous and my stomach hurts.",
+    "expected": "health",
+    "actual": "health",
+    "confidence": 0.695637,
+    "matched_terms": [
+      "feel",
+      "nauseous",
+      "stomach"
+    ]
+  },
+  {
+    "group": "context",
+    "text": "Не могу открыть электронный дневник, забыл код доступа.",
+    "expected": "it",
+    "actual": null,
+    "confidence": 0.49,
+    "matched_terms": [
+      "password"
+    ]
+  },
+  {
+    "group": "context",
+    "text": "Списали деньги дважды за обучение.",
+    "expected": "finance",
+    "actual": null,
+    "confidence": 0.49,
+    "matched_terms": [
+      "tuition"
+    ]
+  },
+  {
+    "group": "context",
+    "text": "Қорытынды баллым ведомоста дұрыс емес.",
+    "expected": "academic",
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": []
+  },
+  {
+    "group": "context",
+    "text": "Ішім ауырып, жүрегім айнып тұр.",
+    "expected": "health",
+    "actual": null,
+    "confidence": 0.351869,
+    "matched_terms": [
+      "sick"
+    ]
+  },
+  {
+    "group": "review",
+    "text": "Salem, komektesinizshi",
+    "expected": null,
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": []
+  },
+  {
+    "group": "review",
+    "text": "Privet, ne znayu chto delat",
+    "expected": null,
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": []
+  },
+  {
+    "group": "review",
+    "text": "Moy parol",
+    "expected": null,
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": []
+  },
+  {
+    "group": "review",
+    "text": "I have a problem with my campus life.",
+    "expected": null,
+    "actual": null,
+    "confidence": 0.385926,
+    "matched_terms": [
+      "campus"
+    ]
+  },
+  {
+    "group": "review",
+    "text": "Ne mogu voiti v pochtu, zabyl parol. I also need a tuition refund.",
+    "expected": null,
+    "actual": "finance",
+    "confidence": 0.879389,
+    "matched_terms": [
+      "refund",
+      "tuition"
+    ]
+  },
+  {
+    "group": "review",
+    "text": "shakirtaqym bank kartama tuspedi zhane emtihan bagalary transkriptte qate",
+    "expected": null,
+    "actual": null,
+    "confidence": 0.49,
+    "matched_terms": [
+      "bank"
+    ]
+  },
+  {
+    "group": "review",
+    "text": "Can you arrange a dormitory room?",
+    "expected": null,
+    "actual": null,
+    "confidence": 0.307242,
+    "matched_terms": [
+      "arrange"
+    ]
+  },
+  {
+    "group": "review",
+    "text": "I need advice about a bus ticket.",
+    "expected": null,
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": []
+  }
+]

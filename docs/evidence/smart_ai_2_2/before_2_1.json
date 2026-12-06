@@ -1,0 +1,494 @@
+[
+  {
+    "group": "intent",
+    "text": "My bank card was debited for the same amount two times for my studies.",
+    "expected_department": "finance",
+    "actual": "finance",
+    "confidence": 0.902263,
+    "matched_terms": [
+      "amount",
+      "bank",
+      "tuition",
+      "two"
+    ],
+    "reason": "Classification based on labeled support examples."
+  },
+  {
+    "group": "intent",
+    "text": "I paid for the semester but the money has not been credited to my balance.",
+    "expected_department": "finance",
+    "actual": null,
+    "confidence": 0.579659,
+    "matched_terms": [
+      "balance",
+      "paid",
+      "semester"
+    ],
+    "reason": "Classification based on labeled support examples."
+  },
+  {
+    "group": "intent",
+    "text": "Can I pay the cost of my studies in three parts?",
+    "expected_department": "finance",
+    "actual": null,
+    "confidence": 0.34526,
+    "matched_terms": [
+      "pay"
+    ],
+    "reason": "Too little known topic evidence. A staff member should review this request."
+  },
+  {
+    "group": "intent",
+    "text": "The monthly allowance for studying never reached my card.",
+    "expected_department": "finance",
+    "actual": null,
+    "confidence": 0.378716,
+    "matched_terms": [
+      "fever",
+      "monthly"
+    ],
+    "reason": "Classification based on labeled support examples. Possible spelling variations recognized."
+  },
+  {
+    "group": "intent",
+    "text": "The sign-in page keeps sending me back to the same screen.",
+    "expected_department": "it",
+    "actual": "it",
+    "confidence": 0.779375,
+    "matched_terms": [
+      "keeps",
+      "login",
+      "screen",
+      "sending"
+    ],
+    "reason": "Classification based on labeled support examples."
+  },
+  {
+    "group": "intent",
+    "text": "I cannot get past the verification code on the sign in page.",
+    "expected_department": "it",
+    "actual": null,
+    "confidence": 0.48746,
+    "matched_terms": [
+      "login"
+    ],
+    "reason": "Too little known topic evidence. A staff member should review this request."
+  },
+  {
+    "group": "intent",
+    "text": "My device sees the wireless access point but fails to establish a link.",
+    "expected_department": "it",
+    "actual": "it",
+    "confidence": 0.757322,
+    "matched_terms": [
+      "access",
+      "fails",
+      "wireless"
+    ],
+    "reason": "Classification based on labeled support examples."
+  },
+  {
+    "group": "intent",
+    "text": "The print job is stuck in the queue and the pages never come out.",
+    "expected_department": "it",
+    "actual": null,
+    "confidence": 0.379932,
+    "matched_terms": [
+      "fever",
+      "print"
+    ],
+    "reason": "Classification based on labeled support examples. Possible spelling variations recognized."
+  },
+  {
+    "group": "intent",
+    "text": "The times of two of my classes overlap in the same slot.",
+    "expected_department": "academic",
+    "actual": null,
+    "confidence": 0.530641,
+    "matched_terms": [
+      "classes",
+      "overlap",
+      "two"
+    ],
+    "reason": "Classification based on labeled support examples."
+  },
+  {
+    "group": "intent",
+    "text": "I want to switch to a different field of study next semester.",
+    "expected_department": "academic",
+    "actual": "academic",
+    "confidence": 0.849461,
+    "matched_terms": [
+      "next",
+      "semester",
+      "study"
+    ],
+    "reason": "Classification based on labeled support examples."
+  },
+  {
+    "group": "intent",
+    "text": "My final mark does not appear on the official record of my studies.",
+    "expected_department": "academic",
+    "actual": null,
+    "confidence": 0.592546,
+    "matched_terms": [
+      "grade",
+      "official",
+      "record"
+    ],
+    "reason": "Classification based on labeled support examples."
+  },
+  {
+    "group": "intent",
+    "text": "I want to remove a subject from my list of registered subjects.",
+    "expected_department": "academic",
+    "actual": null,
+    "confidence": 0.346475,
+    "matched_terms": [
+      "list"
+    ],
+    "reason": "Too little known topic evidence. A staff member should review this request."
+  },
+  {
+    "group": "intent",
+    "text": "My throat hurts and it is painful to swallow.",
+    "expected_department": "health",
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": [],
+    "reason": "Too little known topic evidence. A staff member should review this request."
+  },
+  {
+    "group": "intent",
+    "text": "I feel dizzy whenever I stand up and would like to see someone at the clinic.",
+    "expected_department": "health",
+    "actual": "health",
+    "confidence": 0.969953,
+    "matched_terms": [
+      "clinic",
+      "dizzy",
+      "feel",
+      "like",
+      "see"
+    ],
+    "reason": "Classification based on labeled support examples."
+  },
+  {
+    "group": "intent",
+    "text": "I need someone to talk to about my mental wellbeing.",
+    "expected_department": "health",
+    "actual": null,
+    "confidence": 0.462885,
+    "matched_terms": [
+      "mental"
+    ],
+    "reason": "Too little known topic evidence. A staff member should review this request."
+  },
+  {
+    "group": "intent",
+    "text": "I need a note from a physician confirming that I was ill.",
+    "expected_department": "health",
+    "actual": null,
+    "confidence": 0.49,
+    "matched_terms": [
+      "doctor"
+    ],
+    "reason": "Too little known topic evidence. A staff member should review this request."
+  },
+  {
+    "group": "focus",
+    "text": "My tuition refund was resolved, but now I cannot sign in to my email account.",
+    "expected_department": "it",
+    "actual": null,
+    "confidence": 0.49,
+    "matched_terms": [
+      "account",
+      "email",
+      "login",
+      "refund",
+      "tuition"
+    ],
+    "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+  },
+  {
+    "group": "focus",
+    "text": "The wifi network is fixed, but I still need to appeal my exam grade.",
+    "expected_department": "academic",
+    "actual": null,
+    "confidence": 0.468869,
+    "matched_terms": [
+      "appeal",
+      "exam",
+      "grade",
+      "network",
+      "wifi"
+    ],
+    "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+  },
+  {
+    "group": "focus",
+    "text": "My exam grade issue is resolved. However, my scholarship payment is missing.",
+    "expected_department": "finance",
+    "actual": null,
+    "confidence": 0.49,
+    "matched_terms": [
+      "exam",
+      "grade",
+      "missing",
+      "payment",
+      "scholarship"
+    ],
+    "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+  },
+  {
+    "group": "focus",
+    "text": "The portal password problem has been solved, but I need to book an appointment with a doctor.",
+    "expected_department": "health",
+    "actual": null,
+    "confidence": 0.49,
+    "matched_terms": [
+      "appointment",
+      "book",
+      "doctor",
+      "password",
+      "portal"
+    ],
+    "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+  },
+  {
+    "group": "focus",
+    "text": "The problem with my tuition payment is not resolved, but I also need a portal password reset.",
+    "expected_department": null,
+    "actual": null,
+    "confidence": 0.49,
+    "matched_terms": [
+      "password",
+      "payment",
+      "portal",
+      "reset",
+      "tuition"
+    ],
+    "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+  },
+  {
+    "group": "focus",
+    "text": "The wifi is still not fixed, but I need a refund for tuition.",
+    "expected_department": null,
+    "actual": "finance",
+    "confidence": 0.820097,
+    "matched_terms": [
+      "refund",
+      "tuition",
+      "wifi"
+    ],
+    "reason": "Classification based on labeled support examples."
+  },
+  {
+    "group": "focus",
+    "text": "My exam grade was corrected but is wrong again. I also need a doctor appointment.",
+    "expected_department": null,
+    "actual": null,
+    "confidence": 0.49,
+    "matched_terms": [
+      "appointment",
+      "doctor",
+      "exam",
+      "grade",
+      "wrong"
+    ],
+    "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+  },
+  {
+    "group": "focus",
+    "text": "My scholarship payment is fixed, but I have another question.",
+    "expected_department": null,
+    "actual": "finance",
+    "confidence": 0.900997,
+    "matched_terms": [
+      "another",
+      "payment",
+      "scholarship"
+    ],
+    "reason": "Classification based on labeled support examples."
+  },
+  {
+    "group": "intent",
+    "text": "С моей карты повторно сняли одну и ту же сумму за обучение.",
+    "expected_department": "finance",
+    "actual": "finance",
+    "confidence": 0.791942,
+    "matched_terms": [
+      "amount",
+      "tuition"
+    ],
+    "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved."
+  },
+  {
+    "group": "intent",
+    "text": "Я хочу платить за учебу несколькими частями.",
+    "expected_department": "finance",
+    "actual": "finance",
+    "confidence": 0.894667,
+    "matched_terms": [
+      "payment",
+      "tuition"
+    ],
+    "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved. Possible spelling variations recognized."
+  },
+  {
+    "group": "intent",
+    "text": "Не могу пройти проверку кода при входе в личный кабинет.",
+    "expected_department": "it",
+    "actual": "it",
+    "confidence": 0.719854,
+    "matched_terms": [
+      "account",
+      "login"
+    ],
+    "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved. Possible spelling variations recognized."
+  },
+  {
+    "group": "intent",
+    "text": "Два занятия стоят на одно и то же время.",
+    "expected_department": "academic",
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": [],
+    "reason": "Language detected, but this offline model found too little multilingual topic evidence. Staff review is required."
+  },
+  {
+    "group": "intent",
+    "text": "У меня болит горло и трудно глотать.",
+    "expected_department": "health",
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": [],
+    "reason": "Language detected, but this offline model found too little multilingual topic evidence. Staff review is required."
+  },
+  {
+    "group": "intent",
+    "text": "Оқу ақысын бірнеше бөлікке бөліп төлей аламын ба?",
+    "expected_department": "finance",
+    "actual": "finance",
+    "confidence": 0.894667,
+    "matched_terms": [
+      "payment",
+      "tuition"
+    ],
+    "reason": "Language detected. Offline multilingual topic terms support this route; the original text is preserved. Possible spelling variations recognized."
+  },
+  {
+    "group": "intent",
+    "text": "Екі сабағым бір уақытта өтіп жатыр.",
+    "expected_department": "academic",
+    "actual": null,
+    "confidence": 0.49,
+    "matched_terms": [
+      "course"
+    ],
+    "reason": "Language detected, but this offline model found too little multilingual topic evidence. Staff review is required."
+  },
+  {
+    "group": "intent",
+    "text": "Тамағым ауырып, жұтыну қиын болып тұр.",
+    "expected_department": "health",
+    "actual": null,
+    "confidence": 0.351869,
+    "matched_terms": [
+      "sick"
+    ],
+    "reason": "Language detected, but this offline model found too little multilingual topic evidence. Staff review is required."
+  },
+  {
+    "group": "review",
+    "text": "My card is blue and the screen looks nice.",
+    "expected_department": null,
+    "actual": null,
+    "confidence": 0.340508,
+    "matched_terms": [
+      "screen"
+    ],
+    "reason": "Too little known topic evidence. A staff member should review this request."
+  },
+  {
+    "group": "review",
+    "text": "I need to change my phone number.",
+    "expected_department": null,
+    "actual": null,
+    "confidence": 0.409929,
+    "matched_terms": [
+      "change"
+    ],
+    "reason": "Too little known topic evidence. A staff member should review this request."
+  },
+  {
+    "group": "review",
+    "text": "Can you tell me the cost of a bus ticket in three parts?",
+    "expected_department": null,
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": [],
+    "reason": "Too little known topic evidence. A staff member should review this request."
+  },
+  {
+    "group": "review",
+    "text": "The queue is long and I have to wait.",
+    "expected_department": null,
+    "actual": null,
+    "confidence": 0.25,
+    "matched_terms": [],
+    "reason": "Too little known topic evidence. A staff member should review this request."
+  },
+  {
+    "group": "review",
+    "text": "The wifi issue is not fixed but I also need to ask about my exam grade.",
+    "expected_department": null,
+    "actual": null,
+    "confidence": 0.49,
+    "matched_terms": [
+      "exam",
+      "grade",
+      "wifi"
+    ],
+    "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+  },
+  {
+    "group": "review",
+    "text": "Can you book me a table for two?",
+    "expected_department": null,
+    "actual": null,
+    "confidence": 0.378403,
+    "matched_terms": [
+      "book",
+      "two"
+    ],
+    "reason": "Classification based on labeled support examples."
+  },
+  {
+    "group": "review",
+    "text": "I want to change my name.",
+    "expected_department": null,
+    "actual": null,
+    "confidence": 0.409929,
+    "matched_terms": [
+      "change"
+    ],
+    "reason": "Too little known topic evidence. A staff member should review this request."
+  },
+  {
+    "group": "review",
+    "text": "I paid tuition and need a refund; my email password is also broken.",
+    "expected_department": null,
+    "actual": null,
+    "confidence": 0.49,
+    "matched_terms": [
+      "broken",
+      "email",
+      "paid",
+      "password",
+      "refund",
+      "tuition"
+    ],
+    "reason": "Several departments have strong topic evidence. Staff review is required to determine the main issue."
+  }
+]
