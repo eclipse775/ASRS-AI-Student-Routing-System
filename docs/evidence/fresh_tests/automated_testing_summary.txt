@@ -1,0 +1,23 @@
+Campus Route ASRS - Project 1.11
+Testing date: December 7, 2026
+Commit: 3405b62
+
+Python Unit Tests: 242/242 PASS
+JavaScript Unit Tests: 13/13 PASS
+General Browser Tests: 21/21 PASS
+Urgent Browser Tests: 11/11 PASS
+Sprint 5 UI Tests: 17/17 PASS
+Sprint 6-7 UI Tests: 16/16 PASS
+Feedback & Analytics Tests: 9/9 PASS
+
+Total unit tests: 255/255
+Total browser and UI checks: 74/74
+Total: 329/329 PASS
+
+Emergency alert visibility: 5.319 seconds
+General browser screenshots: 8
+
+Results were collected from successful local test runs.
+Browser test selectors were updated for the new UI.
+Testing used isolated demo databases.
+Usability testing is evaluated separately.
