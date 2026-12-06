@@ -84,13 +84,14 @@ await check('A normal request creates no alert',async()=>{
 });
 await check('Student reports a missed emergency and staff are alerted',async()=>{
   const card=student.locator('.request-card').filter({hasText:'campus wifi'}).first();
-  await card.getByRole('button',{name:'View request'}).click();
+  await card.locator('button[data-action="detail"]').click();
   await student.getByRole('button',{name:'This is an emergency'}).click();
   await student.getByLabel('What is happening? (optional)').fill('I feel very unwell');
   await student.getByRole('button',{name:'Alert staff now'}).click();
   await region.locator('.alert-card').first().waitFor({timeout:30000});
   const text=await region.innerText();
-  if(!/Missed emergency reported/.test(text)||!/very unwell/.test(text))throw new Error(text);
+  if(!/Missed emergency reported/.test(text))throw new Error(text);
+  if(/very unwell/.test(text))throw new Error('Alert exposed the private emergency note: '+text);
 });
 await staff.screenshot({path:path.join(shots,'staff_missed_emergency.png')});
 await check('Unacknowledged alert becomes overdue after 2 minutes and the administrator is warned without seeing request content',async()=>{
