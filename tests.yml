@@ -1,0 +1,20 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Unpack published ASRS source
+        run: unzip -q ASRS_Public_Source.zip -d "$RUNNER_TEMP/asrs"
+      - name: Test published ASRS source
+        run: |
+          cd "$RUNNER_TEMP/asrs/ASRS"
+          python -m unittest discover -s tests -v

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "S1-T01",
+    "sprint": 1,
+    "story": "Foundation",
+    "title": "Set up eight-entity SQLite schema and departments",
+    "owner": "AI/Backend Developer",
+    "status": "Done",
+    "evidence": "app/schema.sql"
+  },
+  {
+    "id": "S1-T02",
+    "sprint": 1,
+    "story": "Foundation",
+    "title": "Implement registration, hashed passwords, session rotation and CSRF",
+    "owner": "AI/Backend Developer",
+    "status": "Done",
+    "evidence": "app/server.py; app/security.py"
+  },
+  {
+    "id": "S1-T03",
+    "sprint": 1,
+    "story": "US1",
+    "title": "Prepare labeled training and separate evaluation data",
+    "owner": "AI/Backend Developer",
+    "status": "Done",
+    "evidence": "data/training.json; data/evaluation.json"
+  },
+  {
+    "id": "S1-T04",
+    "sprint": 1,
+    "story": "US1",
+    "title": "Implement supervised classifier, confidence and safety guards",
+    "owner": "AI/Backend Developer",
+    "status": "Done",
+    "evidence": "app/ml.py"
+  },
+  {
+    "id": "S1-T05",
+    "sprint": 1,
+    "story": "US1",
+    "title": "Implement request CRUD and automatic department routing",
+    "owner": "AI/Backend Developer",
+    "status": "Done",
+    "evidence": "app/service.py"
+  },
+  {
+    "id": "S1-T06",
+    "sprint": 1,
+    "story": "US2",
+    "title": "Persist receipts and notification history with unique event links",
+    "owner": "Frontend Developer",
+    "status": "Done",
+    "evidence": "app/service.py; app/schema.sql"
+  },
+  {
+    "id": "S1-T07",
+    "sprint": 1,
+    "story": "US1-US2",
+    "title": "Build student intake and notification interface",
+    "owner": "Frontend Developer",
+    "status": "Done",
+    "evidence": "static/app.js; static/style.css"
+  },
+  {
+    "id": "S1-T08",
+    "sprint": 1,
+    "story": "US1-US2",
+    "title": "Verify routing, notices, validation and privacy",
+    "owner": "QA Tester",
+    "status": "Done",
+    "evidence": "tests/test_acceptance.py"
+  },
+  {
+    "id": "S1-T09",
+    "sprint": 1,
+    "story": "Management",
+    "title": "Prepare proposal, backlog, architecture and report",
+    "owner": "Product Owner / Scrum Master",
+    "status": "Done",
+    "evidence": "docs/sprint_1/report.md"
+  },
+  {
+    "id": "S2-T01",
+    "sprint": 2,
+    "story": "US3",
+    "title": "Persist admin-adjustable threshold",
+    "owner": "AI/Backend Developer",
+    "status": "Done",
+    "evidence": "app/server.py; app/schema.sql"
+  },
+  {
+    "id": "S2-T02",
+    "sprint": 2,
+    "story": "US3",
+    "title": "Implement four-business-hour review deadline and overdue flag",
+    "owner": "AI/Backend Developer",
+    "status": "Done",
+    "evidence": "app/database.py; app/service.py"
+  },
+  {
+    "id": "S2-T03",
+    "sprint": 2,
+    "story": "US3",
+    "title": "Record staff corrections with original request snapshot",
+    "owner": "AI/Backend Developer",
+    "status": "Done",
+    "evidence": "app/service.py"
+  },
+  {
+    "id": "S2-T04",
+    "sprint": 2,
+    "story": "US4",
+    "title": "Implement support authorization, sorting and queue filters",
+    "owner": "AI/Backend Developer",
+    "status": "Done",
+    "evidence": "app/server.py"
+  },
+  {
+    "id": "S2-T05",
+    "sprint": 2,
+    "story": "US4",
+    "title": "Build direct routing and reassignment UI",
+    "owner": "Frontend Developer / UX Designer",
+    "status": "Done",
+    "evidence": "static/app.js"
+  },
+  {
+    "id": "S2-T06",
+    "sprint": 2,
+    "story": "US5",
+    "title": "Implement state transitions, resolution, history and versions",
+    "owner": "Full-stack Developer",
+    "status": "Done",
+    "evidence": "app/service.py"
+  },
+  {
+    "id": "S2-T07",
+    "sprint": 2,
+    "story": "US5",
+    "title": "Implement student list polling while preserving form inputs",
+    "owner": "Full-stack Developer",
+    "status": "Done",
+    "evidence": "static/app.js"
+  },
+  {
+    "id": "S2-T08",
+    "sprint": 2,
+    "story": "US3-US5",
+    "title": "Verify 500 requests, ownership, rerouting and concurrency",
+    "owner": "QA Tester",
+    "status": "Done",
+    "evidence": "tests/test_acceptance.py"
+  },
+  {
+    "id": "S2-T09",
+    "sprint": 2,
+    "story": "Management",
+    "title": "Prepare criteria audit, sprint report, evidence and delivery ZIP",
+    "owner": "Product Owner / Scrum Master",
+    "status": "Done",
+    "evidence": "docs/criteria_audit.md; docs/sprint_2/report.md"
+  },
+  {
+    "id": "US6",
+    "sprint": 3,
+    "story": "US6",
+    "title": "Priority / Urgent Request Detection",
+    "owner": "AI/Backend Developer",
+    "status": "Done",
+    "evidence": "app/urgency.py; app/service.py; static/features.js"
+  },
+  {
+    "id": "US7",
+    "sprint": 3,
+    "story": "US7",
+    "title": "Multi-language Request Handling",
+    "owner": "AI/Backend Developer & Localization Specialist",
+    "status": "Done",
+    "evidence": "app/language.py; app/ml.py; app/llm.py; static/features.js"
+  },
+  {
+    "id": "US8",
+    "sprint": 4,
+    "story": "US8",
+    "title": "Student Feedback on Resolution",
+    "owner": "Frontend Developer",
+    "status": "Done",
+    "evidence": "app/features.py; static/features.js"
+  },
+  {
+    "id": "US9",
+    "sprint": 4,
+    "story": "US9",
+    "title": "Admin Analytics Dashboard",
+    "owner": "Data Analyst & Backend Developer",
+    "status": "Done",
+    "evidence": "app/features.py; static/features.js"
+  },
+  {
+    "id": "US10",
+    "sprint": 5,
+    "story": "US10",
+    "title": "Student Request Search & Filters",
+    "owner": "Frontend Developer & UX Designer",
+    "status": "Done",
+    "evidence": "static/app.js; static/style.css"
+  },
+  {
+    "id": "REVIEW-01",
+    "sprint": 1,
+    "story": "Review",
+    "title": "Record actual team roles, defence date and Product Owner acceptance",
+    "owner": "Team / Product Owner",
+    "status": "Review",
+    "evidence": "Human course action; no completion claimed"
+  },
+  {
+    "id": "REVIEW-02",
+    "sprint": 2,
+    "story": "Review",
+    "title": "Record actual Sprint 2 demo feedback and accepted stories",
+    "owner": "Team / Product Owner",
+    "status": "Review",
+    "evidence": "Human course action; no completion claimed"
+  },
+  {
+    "id": "US11",
+    "sprint": 5,
+    "story": "US11",
+    "title": "Student–Staff Messaging on a Request",
+    "owner": "Full-stack Developer & UX Designer",
+    "status": "Done",
+    "evidence": "app/messaging.py; static/app.js"
+  },
+  {
+    "id": "US12",
+    "sprint": 5,
+    "story": "US12",
+    "title": "Student Profile Panel",
+    "owner": "Frontend Developer & UX Designer",
+    "status": "Done",
+    "evidence": "static/app.js; static/style.css; app/server.py"
+  },
+  {
+    "id": "REVIEW-03",
+    "sprint": 5,
+    "story": "Review",
+    "title": "Record actual Sprint 5 demo feedback and accepted stories",
+    "owner": "Team / Product Owner",
+    "status": "Review",
+    "evidence": "Human course action; no completion claimed"
+  },
+  {
+    "id": "US13",
+    "sprint": 6,
+    "story": "US13",
+    "title": "SLA Tracking & Overdue Request Reminders",
+    "owner": "Backend Developer & Frontend Developer",
+    "status": "Done",
+    "evidence": "app/business_time.py; app/scheduler.py; app/features.py; static/features.js"
+  },
+  {
+    "id": "US14",
+    "sprint": 6,
+    "story": "US14",
+    "title": "Request Attachments",
+    "owner": "Full-stack Developer",
+    "status": "Done",
+    "evidence": "app/attachments.py; app/server.py; static/features.js"
+  },
+  {
+    "id": "US15",
+    "sprint": 7,
+    "story": "US15",
+    "title": "Audit Log of Routing & Status Changes",
+    "owner": "Backend Developer & QA Tester",
+    "status": "Done",
+    "evidence": "app/audit.py; app/features.py; app/server.py"
+  },
+  {
+    "id": "US16",
+    "sprint": 7,
+    "story": "US16",
+    "title": "Personal Data Retention & Deletion",
+    "owner": "Backend Developer & QA Tester",
+    "status": "Done",
+    "evidence": "app/privacy.py; app/scheduler.py; app/features.py"
+  }
+]
