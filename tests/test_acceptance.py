@@ -277,6 +277,18 @@ class AcceptanceTests(unittest.TestCase):
         self.assertEqual(self.other.call("POST",f"/api/notifications/{note['id']}/read",{})[0],404)
         self.assertEqual(self.other.call("GET","/api/notifications")[1]["notifications"],[])
 
+    def test_mark_all_notifications_read_only_affects_owner(self):
+        self.one_request()
+        self.student.create(title="Second", message="I forgot my portal password and cannot login to my email account")
+        own=self.student.call("GET","/api/notifications")[1]["notifications"]
+        self.assertTrue(own and all(n["read_at"] is None for n in own))
+        status,body=self.student.call("POST","/api/notifications/read-all",{})
+        self.assertEqual(status,200);self.assertEqual(body["updated"],len(own))
+        self.assertTrue(all(n["read_at"] for n in self.student.call("GET","/api/notifications")[1]["notifications"]))
+        self.assertEqual(self.student.call("POST","/api/notifications/read-all",{})[1]["updated"],0)
+        self.assertEqual(self.student.call("POST","/api/notifications/read-all",csrf=False)[0],403)
+        self.assertEqual(self.support.call("POST","/api/notifications/read-all",{})[0],403)
+
     def test_validation_handles_invalid_json_and_fields(self):
         self.assertEqual(self.student.call("POST","/api/requests",raw=b'{bad json')[0],400)
         self.assertEqual(self.student.create(message="short")[0],400)
