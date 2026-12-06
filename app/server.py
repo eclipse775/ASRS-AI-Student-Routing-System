@@ -343,6 +343,11 @@ class Application:
                                  FROM staff_notifications n WHERE n.user_id=?
                                  ORDER BY n.created_at DESC,n.id DESC LIMIT 100""", (user["id"],)).fetchall()
             return {"notifications": [dict(r) for r in rows]}, 200
+        if path == "/api/staff/notifications/read-all" and method == "POST":
+            self.require_sprint2()
+            require_role(user, "support")
+            cursor = db.execute("UPDATE staff_notifications SET read_at=? WHERE user_id=? AND read_at IS NULL", (utc_now(), user["id"]))
+            return {"read": True, "updated": cursor.rowcount}, 200
         match = re.fullmatch(r"/api/staff/notifications/(\d+)/read", path)
         if match and method == "POST":
             self.require_sprint2()
@@ -430,6 +435,10 @@ class Application:
             require_role(user, "student")
             rows = db.execute("SELECT * FROM notifications WHERE user_id=? ORDER BY created_at DESC,id DESC", (user["id"],))
             return {"notifications": [dict(r) for r in rows]}, 200
+        if path == "/api/notifications/read-all" and method == "POST":
+            require_role(user, "student")
+            cursor = db.execute("UPDATE notifications SET read_at=? WHERE user_id=? AND read_at IS NULL", (utc_now(), user["id"]))
+            return {"read": True, "updated": cursor.rowcount}, 200
         match = re.fullmatch(r"/api/notifications/(\d+)/read", path)
         if match and method == "POST":
             require_role(user, "student")
