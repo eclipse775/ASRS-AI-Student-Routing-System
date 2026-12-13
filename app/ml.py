@@ -100,7 +100,9 @@ class Classifier:
         if excluded and not review_required:
             reason += (" An explicitly resolved earlier issue was ignored." if focus_current(text)[1]
                        else " An explicitly excluded topic was ignored.")
-        return {"suggested_code": label, "confidence": round(confidence, 6),
+        # Do not expose an arbitrary alphabetical department when all the
+        # evidence is missing. The request still follows the review policy.
+        return {"suggested_code": label if matched else "review", "confidence": round(confidence if matched else 0.0, 6),
                 "review_required": review_required, "intake_revision": REVISION,
                 "probabilities": {k: round(v, 6) for k, v in probabilities.items()},
                 "matched_terms": matched[:12], "reason": reason,

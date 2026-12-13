@@ -8,6 +8,8 @@ EMAIL_RE = re.compile(r"^[^\s@]+@[^\s@]+\.[^\s@]+$")
 
 
 def gateway_status():
+    if os.environ.get("CAMPUS_ROUTE_DEMO_NO_EMAIL") == "1":
+        return {"email_configured": False}
     host, sender = os.environ.get("SMTP_HOST", "").strip(), os.environ.get("SMTP_FROM", "").strip()
     try:
         port = int(os.environ.get("SMTP_PORT", "587"))

@@ -8,6 +8,7 @@ import re
 import unicodedata
 from collections import defaultdict
 from app.language import LEXICON
+from app.injury import current_fracture
 from app.context_intake import context_features
 from app.intent_intake import PROTECTED, intent_features, focus_current
 
@@ -126,6 +127,10 @@ class SmartIntake:
                     if f:
                         extra.append(f); corrected.append(f)
                 i+=1
+        # A reported acute fracture carries both injury and medical context.
+        # Use existing learned features; works with previously deployed models.
+        if current_fracture(normalized):
+            extra.extend(f for f in ("injury", "medical", "health") if f in self.vocabulary)
         extra.extend(context_features(normalized, self.vocabulary))
         extra.extend(intent_features(normalized, self.vocabulary))
         return normalized,extra,sorted(set(corrected)),excluded

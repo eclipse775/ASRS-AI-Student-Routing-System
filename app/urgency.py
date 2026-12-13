@@ -8,6 +8,7 @@ import json
 import re
 import unicodedata
 from pathlib import Path
+from app.injury import current_fracture
 
 RULES_PATH = Path(__file__).with_name("urgency_rules.json")
 # Used only when an emergency is detected but neither the rules nor the AI name a department.
@@ -44,6 +45,12 @@ def detect_urgency(title, message):
             score += s["weight"]
             if s.get("department"):
                 by_department[s["department"]] = by_department.get(s["department"], 0.0) + s["weight"]
+    # A freshly reported fracture warrants immediate campus health review.
+    # This is a routing policy, not an assessment of clinical severity.
+    if current_fracture(text):
+        signals.append("reported_fracture")
+        score += 1.0
+        by_department["health"] = by_department.get("health", 0.0) + 1.0
     detected = score >= rules["threshold"]
     department = max(by_department, key=by_department.get) if detected and by_department else None
     return {"detected": detected, "score": round(score, 2), "signals": signals, "department": department,

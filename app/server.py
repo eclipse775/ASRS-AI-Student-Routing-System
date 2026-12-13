@@ -236,7 +236,12 @@ class Application:
         if path == "/api/session" and method == "GET":
             csrf = session["csrf_token"] if session else self.new_session(db, None, headers)
             return {"user": public_user(user), "csrf_token": csrf, "sprint": self.sprint,
-                    "ai": self.classifier.status(), "university": university_info()}, 200
+                    "ai": self.classifier.status(), "university": university_info(),
+                    "demo_accounts": ([
+                        {"role": "Student", "email": "240103030@sdu.edu.kz", "password": "Student123!"},
+                        {"role": "Support Officer", "email": "helpdesk@sdu.edu.kz", "password": "Support123!"},
+                        {"role": "Administrator", "email": "admin@sdu.edu.kz", "password": "Admin12345!"},
+                    ][:1 if self.sprint == 1 else 3] + ([{"role": "Disposable Student (privacy test only)", "email": "250103031@sdu.edu.kz", "password": "Student123!"}] if self.sprint != 1 and getattr(self, "show_exam_accounts", False) else []) if getattr(self, "show_demo_accounts", False) and not user else [])}, 200
         if path == "/api/auth/register" and method == "POST":
             name = clean_text(data, "name", 2, 80).strip()
             email = self.valid_student_email(data)
