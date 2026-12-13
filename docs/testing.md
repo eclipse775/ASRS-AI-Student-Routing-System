@@ -1,6 +1,44 @@
 # Testing and verification
 
-## Verification status
+## Latest verification — December 13, 2026
+
+The latest source package was tested locally using isolated test databases and synthetic data.
+
+| Test category | Result |
+|---|---|
+| Python automated tests | 253/253 passed |
+| JavaScript automated tests | 13/13 passed |
+| Total automated tests | 266/266 passed |
+| Python execution time | 141.044 seconds |
+| Failures and errors | 0 |
+| Railway homepage | Accessible |
+
+### Local AI evaluation
+
+- Total synthetic evaluation cases: 40.
+- Correct automatic routing: 24.
+- Correct manual review decisions: 12.
+- Clear requests conservatively sent to manual review: 4.
+- Incorrect automatic routing decisions: 0.
+
+### Previous verification — December 7, 2026
+
+A total of 329 automated checks passed, including Python, JavaScript, browser, emergency alert, Sprint 5, Sprint 6–7, feedback and analytics checks.
+
+### Testing evidence
+
+[Final testing evidence — December 13](evidence/final_tests_2026-12-13/)
+
+[Previous testing evidence — December 7](evidence/fresh_tests/)
+
+### Current limitations
+
+- Full browser regression testing on Railway remains pending.
+- Live Gemini API verification remains pending for the latest version.
+- Synthetic evaluation results do not establish real-campus accuracy.
+- Historical results below describe earlier development versions and should not be interpreted as the latest verification results.
+
+## Historical verification records
 
 The archived evidence below records an earlier US1-US11 baseline and predates the current US10 search/filter scope. It does not cover the US8-US16 additions or the revised US12 profile-panel scope in this source version. Apart from the Sprint 5 browser check recorded below, those feature paths have not been browser-tested in this delivery, so the historical results below must not be treated as verification of the complete 16-story release.
 
