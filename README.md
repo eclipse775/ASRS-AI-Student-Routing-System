@@ -4,6 +4,14 @@ Project 1.11 | Practice group 10P
 
 Campus Route is a classroom prototype for student requests, AI-assisted department routing, staff review, messaging, notifications, emergency alerts, analytics and privacy workflows.
 
+## Live Demo
+
+Campus Route is deployed on Railway.
+
+[Open Campus Route](https://asrs-ai-student-routing-system-production.up.railway.app)
+
+This deployment is intended for classroom demonstration and uses synthetic data.
+
 ## Run locally (macOS, Windows or Linux)
 
 Python 3.11 or newer is required. The runtime uses the Python standard library.
