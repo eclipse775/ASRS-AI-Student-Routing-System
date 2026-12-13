@@ -8,6 +8,9 @@ from wsgiref.simple_server import WSGIServer, make_server
 
 from app.database import initialize, seed_demo, seed_demo_average_ratings
 from app.server import Application
+from app.demo_sla import seed_exam_sla
+from app.demo_exam import seed_exam_data
+from app.scheduler import run_sla_reminders
 from app.config import load_env
 from app.llm import build_classifier
 from app.ml import Classifier
@@ -30,17 +33,30 @@ def main():
     args = parser.parse_args()
     load_env(Path(__file__).resolve().parent)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+    if args.demo:
+        # Classroom alarms must never send real emails.
+        os.environ["CAMPUS_ROUTE_DEMO_NO_EMAIL"] = "1"
     initialize(args.database)
     try:
         classifier = build_classifier(Path(__file__).resolve().parent, args.ai)
     except ValueError as error:
         parser.error(str(error))
     app = Application(args.database, sprint=args.sprint, secure_cookies=args.secure_cookies, classifier=classifier)
+    app.show_demo_accounts = args.demo and os.environ.get("CAMPUS_ROUTE_SHOW_DEMO_ACCOUNTS", "1") == "1"
+    app.show_exam_accounts = args.demo and os.environ.get("CAMPUS_ROUTE_EXAM_DATA", "1") == "1"
     if args.demo:
         seed_demo(args.database)
         demo_classifier = Classifier(Path(__file__).resolve().parent / "data" / "training.json")
         seed_demo_average_ratings(args.database, demo_classifier)
-        print("Demo data ready: five student accounts, five resolved requests, IT average rating 3.0.")
+        if os.environ.get("CAMPUS_ROUTE_EXAM_SLA", "1") == "1":
+            seed_exam_sla(args.database, demo_classifier)
+            print("Synthetic exam SLA fixtures ready (Overdue / On Time).")
+        if app.show_exam_accounts:
+            seed_exam_data(args.database, demo_classifier)
+            print("Synthetic exam data ready (feedback, review, attachments, privacy and analytics).")
+        if not args.no_scheduler and os.environ.get("CAMPUS_ROUTE_EXAM_SLA", "1") == "1":
+            run_sla_reminders(args.database)
+        print("Demo data ready. Classroom email delivery is disabled.")
     if not args.no_scheduler:
         app.start_scheduler()
     status = classifier.status()

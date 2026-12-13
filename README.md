@@ -35,3 +35,22 @@ Node.js is needed for the JavaScript tests and optional browser checks, not the 
 - `docs/` — project documents, evidence and [UI mockups](docs/documentation/ui)
 
 [Documentation build instructions](docs/documentation/README.md) · [Demo guide](docs/demo_guide.md) · [Hosted demo](https://campus-route-asrs.onrender.com)
+
+### Classroom demo login
+
+The sign-in page shows three demo account cards when started with `--demo`. Choose **Use account**, then **Sign in**. Set `CAMPUS_ROUTE_SHOW_DEMO_ACCOUNTS=0` to hide the cards. Ordinary runs without `--demo` never expose them. Use only synthetic data in the publicly accessible demo. Hiding the cards does not disable existing demo accounts; remove or restrict those accounts before real deployment.
+
+On macOS, double-click `Start_Campus_Route.command` (Python 3.11+ must already be installed). It opens the local demo in your browser; leave its window running. If macOS blocks the file, open your usual project launcher instead.
+
+
+## Final exam demo fixtures
+
+Start with `--demo` and a dedicated synthetic database. Exam data is created automatically with `CAMPUS_ROUTE_EXAM_DATA=1` and `CAMPUS_ROUTE_EXAM_SLA=1` (defaults). Demo mode disables SMTP delivery, including simulated emergency emails; in-app alerts and reminders still work. Never use a production database or real personal information.
+
+The main student, support and administrator credentials are unchanged. The fourth login card is a disposable student for the privacy task only: `250103031@sdu.edu.kz` / `Student123!`. After its deletion, restarting the demo recreates a new disposable identity and request; the previous identity stays anonymized.
+
+The fixtures cover all five departments, two manual review cases, open and resolved requests, feedback, an active conversation, a downloadable attachment, overdue/on-time SLA cases, a missed-emergency scenario and a disposable privacy request. The fresh database has 21 synthetic requests including the original five rated examples. Synthetic ratings, response times and routing agreement are not empirical performance metrics.
+
+The supplied sample PNG is available at `/exam_wifi_example.png` on the deployed website after updating. Download and use it in the attachment task; no real information is in the file. Create the task-specific titles `Exam Tuition 01`, `Exam Review 02`, `Exam Emergency 04`, `Exam RU 06`, `Exam KZ 06`, and `Exam Attachment 11` during the tasks, not at startup, to avoid ambiguity. For repeat evaluations use a fresh demo database or unique titles, and use backup fixtures `Exam Demo Finance Backup`, `Exam Demo Manual Review A/B`, and `Exam Demo Feedback A/B/C` as appropriate. Existing completed exam tasks are not reset automatically. SLA seed refreshes the prepared on-time deadline on startup when needed.
+
+Run the new checks with `python -m unittest tests.test_exam_demo -v`. The exam fixtures have been tested locally using Local AI, isolated databases, and API calls; browser rendering, Render deployment, Gemini, and the complete regression suite require separate verification.
