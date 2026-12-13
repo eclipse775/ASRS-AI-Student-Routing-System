@@ -27,7 +27,7 @@
   ],
   "links": {
     "repository": "https://github.com/eclipse775/ASRS-AI-Student-Routing-System",
-    "working_system": "https://campus-route-asrs.onrender.com",
+    "working_system": "https://asrs-ai-student-routing-system-production.up.railway.app",
     "mockups": "https://github.com/eclipse775/ASRS-AI-Student-Routing-System/tree/main/docs/documentation/ui",
     "video": "Pending recording"
   }
