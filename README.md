@@ -61,4 +61,15 @@ The fixtures cover all five departments, two manual review cases, open and resol
 
 The supplied sample PNG is available at `/exam_wifi_example.png` on the deployed website after updating. Download and use it in the attachment task; no real information is in the file. Create the task-specific titles `Exam Tuition 01`, `Exam Review 02`, `Exam Emergency 04`, `Exam RU 06`, `Exam KZ 06`, and `Exam Attachment 11` during the tasks, not at startup, to avoid ambiguity. For repeat evaluations use a fresh demo database or unique titles, and use backup fixtures `Exam Demo Finance Backup`, `Exam Demo Manual Review A/B`, and `Exam Demo Feedback A/B/C` as appropriate. Existing completed exam tasks are not reset automatically. SLA seed refreshes the prepared on-time deadline on startup when needed.
 
-Run the new checks with `python -m unittest tests.test_exam_demo -v`. The exam fixtures have been tested locally using Local AI, isolated databases, and API calls; browser rendering, Render deployment, Gemini, and the complete regression suite require separate verification.
+Run the exam-specific checks with `python -m unittest tests.test_exam_demo -v`.
+
+## Latest Testing Results — December 13, 2026
+
+- Python tests: 253/253 passed.
+- JavaScript tests: 13/13 passed.
+- Total: 266/266 automated tests passed locally.
+- Local AI evaluation: 40 synthetic cases with no incorrect automatic routing decisions.
+- Previous testing on December 7: 329 automated checks passed, including browser tests.
+- Railway deployment: public homepage accessible.
+
+Full browser regression testing on Railway and live Gemini API verification are still pending.
