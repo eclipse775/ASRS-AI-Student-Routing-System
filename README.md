@@ -34,7 +34,7 @@ Node.js is needed for the JavaScript tests and optional browser checks, not the 
 - `tests/`, `scripts/` — automated tests and tools
 - `docs/` — project documents, evidence and [UI mockups](docs/documentation/ui)
 
-[Documentation build instructions](docs/documentation/README.md) · [Demo guide](docs/demo_guide.md) · [Hosted demo](https://campus-route-asrs.onrender.com)
+[Documentation build instructions](docs/documentation/README.md) · [Demo guide](docs/demo_guide.md) · [Hosted demo](https://asrs-ai-student-routing-system-production.up.railway.app)
 
 ### Classroom demo login
 
