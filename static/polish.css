@@ -332,3 +332,15 @@ dialog[open] .timeline-item:nth-child(n+4){animation-delay:.15s}
 
 /* Preserve a visible, circular keyboard focus on the close control. */
 .close:focus-visible{border-radius:50%;outline:2px solid var(--green);outline-offset:3px}
+
+/* Classroom demo account selector */
+.demo-accounts{margin-top:22px;border-top:1px solid var(--line);padding-top:14px;display:grid;gap:8px;color:var(--ink)}
+.demo-accounts-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:750;font-size:14px}
+.demo-accounts-heading span{font-size:10px;font-weight:650;color:var(--green);background:var(--green-light);border-radius:999px;padding:3px 8px}
+.demo-accounts p{font-size:12px;line-height:1.45;color:var(--muted);margin:0}
+.demo-account{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:10px;padding:9px 10px;background:var(--surface-2)}
+.demo-account>div{min-width:0;display:grid;gap:3px}
+.demo-account strong{font-size:13px}.demo-account small{font-size:11px;color:var(--muted);overflow-wrap:anywhere}
+.demo-fill{flex-shrink:0;border:1px solid var(--line);background:var(--surface);color:var(--green);border-radius:8px;font-size:11px;font-weight:700;padding:8px;cursor:pointer}
+.demo-fill:hover{border-color:var(--green);background:var(--green-light)}
+@media(max-width:420px){.demo-account{padding:8px}.demo-fill{padding:7px}.demo-accounts-heading span{font-size:9px}}
