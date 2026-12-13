@@ -1,0 +1,88 @@
+TAP version 13
+# Subtest: US10: no filters returns all owned requests
+ok 1 - US10: no filters returns all owned requests
+  ---
+  duration_ms: 12.384551
+  type: 'test'
+  ...
+# Subtest: US10: reference search
+ok 2 - US10: reference search
+  ---
+  duration_ms: 5.168011
+  type: 'test'
+  ...
+# Subtest: US10: subject search ignores case and surrounding spaces
+ok 3 - US10: subject search ignores case and surrounding spaces
+  ---
+  duration_ms: 2.902599
+  type: 'test'
+  ...
+# Subtest: US10: message search
+ok 4 - US10: message search
+  ---
+  duration_ms: 2.437362
+  type: 'test'
+  ...
+# Subtest: US10: department text search
+ok 5 - US10: department text search
+  ---
+  duration_ms: 1.492271
+  type: 'test'
+  ...
+# Subtest: US10: non-English message search
+ok 6 - US10: non-English message search
+  ---
+  duration_ms: 1.937722
+  type: 'test'
+  ...
+# Subtest: US10: exact status filter
+ok 7 - US10: exact status filter
+  ---
+  duration_ms: 3.114084
+  type: 'test'
+  ...
+# Subtest: US10: Open includes unresolved and escalated requests
+ok 8 - US10: Open includes unresolved and escalated requests
+  ---
+  duration_ms: 2.282664
+  type: 'test'
+  ...
+# Subtest: US10: department filter
+ok 9 - US10: department filter
+  ---
+  duration_ms: 3.039895
+  type: 'test'
+  ...
+# Subtest: US10: unassigned requests appear in staff review queue
+ok 10 - US10: unassigned requests appear in staff review queue
+  ---
+  duration_ms: 1.755842
+  type: 'test'
+  ...
+# Subtest: US10: search, status and department filters combine
+ok 11 - US10: search, status and department filters combine
+  ---
+  duration_ms: 1.419075
+  type: 'test'
+  ...
+# Subtest: US10: no matching requests shows empty-filter message
+ok 12 - US10: no matching requests shows empty-filter message
+  ---
+  duration_ms: 1.627543
+  type: 'test'
+  ...
+# Subtest: US10: resetting filter values restores all requests
+ok 13 - US10: resetting filter values restores all requests
+  ---
+  duration_ms: 2.41418
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 179.120661
